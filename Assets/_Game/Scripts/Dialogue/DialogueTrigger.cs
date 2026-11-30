@@ -10,6 +10,8 @@ namespace Jamie.Gameplay
         [SerializeField] private DialogueSequence[] sequences = new DialogueSequence[0];
         [SerializeField] private bool playOnSceneStart;
         [SerializeField] private bool playOnPlayerEntry;
+        [SerializeField, Tooltip("When assigned, player entry only plays while this door is open.")]
+        private DoorMechanism entryDoor;
 
         [Header("Available Phases")]
         [SerializeField] private HospitalPhase firstPhase = HospitalPhase.First;
@@ -53,7 +55,8 @@ namespace Jamie.Gameplay
 
         private void OnTriggerEnter2D(Collider2D other)
         {
-            if (playOnPlayerEntry && other != null &&
+            if (playOnPlayerEntry && (entryDoor == null || entryDoor.IsOpen) &&
+                other != null &&
                 other.GetComponentInParent<PlayerController>() != null)
                 Play();
         }

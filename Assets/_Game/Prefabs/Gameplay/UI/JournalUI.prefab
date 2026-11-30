@@ -1087,6 +1087,7 @@ RectTransform:
   m_Children:
   - {fileID: 1949108312870845335}
   - {fileID: 5783269328786488790}
+  - {fileID: 1136690985836674341}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -1174,6 +1175,18 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 278075732880036477}
+        m_TargetAssemblyTypeName: Jamie.Gameplay.DialogueTrigger, Assembly-CSharp
+        m_MethodName: Play
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1578828211840190441}
         m_TargetAssemblyTypeName: Jamie.Gameplay.DialogueTrigger, Assembly-CSharp
         m_MethodName: Play
         m_Mode: 0
@@ -3100,3 +3113,55 @@ MonoBehaviour:
   playOnPlayerEntry: 0
   firstPhase: 2
   lastPhase: 2
+--- !u!1 &8387951496285757335
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1136690985836674341}
+  - component: {fileID: 1578828211840190441}
+  m_Layer: 0
+  m_Name: Phase3MapDialogue
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1136690985836674341
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8387951496285757335}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4831834627211656115}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1578828211840190441
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8387951496285757335}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a4cab17d62d47dbb597e46816fb8e56, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.DialogueTrigger
+  dialoguePlayer: {fileID: 0}
+  sequences:
+  - {fileID: 11400000, guid: 4f06fdad2919db448b3b881d46001a88, type: 2}
+  playOnSceneStart: 0
+  playOnPlayerEntry: 0
+  entryDoor: {fileID: 0}
+  firstPhase: 3
+  lastPhase: 3
