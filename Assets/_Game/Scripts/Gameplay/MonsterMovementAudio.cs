@@ -12,6 +12,63 @@ namespace Jamie.Gameplay
         [SerializeField] private StudioEventEmitter walkEmitter;
         [SerializeField, Min(0f)] private float minimumSpeed = 0.1f;
 
+        private StudioEventEmitter[] emitters;
+        private bool[] emitterEnabled;
+        private bool[] resumeEmitter;
+        private EmitterGameEvent[] originalPlayTrigger;
+        private bool muted;
+
+        public bool IsMuted => muted;
+
+        public void SetMuted(bool value)
+        {
+            if (muted == value)
+                return;
+
+            if (emitters == null)
+            {
+                emitters = GetComponentsInChildren<StudioEventEmitter>(true);
+                emitterEnabled = new bool[emitters.Length];
+                resumeEmitter = new bool[emitters.Length];
+                originalPlayTrigger = new EmitterGameEvent[emitters.Length];
+                for (int i = 0; i < emitters.Length; i++)
+                {
+                    emitterEnabled[i] = emitters[i].enabled;
+                    originalPlayTrigger[i] = emitters[i].EventPlayTrigger;
+                }
+            }
+
+            muted = value;
+            for (int i = 0; i < emitters.Length; i++)
+            {
+                StudioEventEmitter emitter = emitters[i];
+                if (emitter == null)
+                    continue;
+
+                if (muted)
+                {
+                    resumeEmitter[i] = emitter.IsActive ||
+                        originalPlayTrigger[i] == EmitterGameEvent.ObjectStart ||
+                        originalPlayTrigger[i] == EmitterGameEvent.ObjectEnable;
+                    emitter.Stop();
+                    emitter.enabled = false;
+                }
+                else
+                {
+                    bool resume = emitterEnabled[i] && resumeEmitter[i] &&
+                        emitter.gameObject.activeInHierarchy;
+                    if (resume &&
+                        (originalPlayTrigger[i] == EmitterGameEvent.ObjectStart ||
+                         originalPlayTrigger[i] == EmitterGameEvent.ObjectEnable))
+                        emitter.EventPlayTrigger = EmitterGameEvent.None;
+
+                    emitter.enabled = emitterEnabled[i];
+                    if (resume)
+                        emitter.Play();
+                }
+            }
+        }
+
         private void Awake()
         {
             if (agent == null)
@@ -27,7 +84,7 @@ namespace Jamie.Gameplay
         private void LateUpdate()
         {
             bool moving =
-                Time.timeScale > 0f &&
+                !muted && Time.timeScale > 0f &&
                 agent.isActiveAndEnabled &&
                 agent.isOnNavMesh &&
                 !agent.isStopped &&

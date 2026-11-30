@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 171fee60b39c47d982e6438cbe7288fd, type: 3}
+  m_Name: Alfie_Phase2Map
+  m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.DialogueSequence
+  dialogueId: story.phase2.map
+  playOncePerSession: 1
+  presentation: 0
+  lines:
+  - speaker: Alfie
+    text: Oh, look, the map changed! That means I can go to the nurse room and the
+      examination room now.
+    holdSeconds: 8

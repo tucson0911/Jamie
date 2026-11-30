@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.Events;
 
 namespace Jamie.Gameplay
 {
@@ -8,6 +9,9 @@ namespace Jamie.Gameplay
     public sealed class JournalController : MonoBehaviour
     {
         [SerializeField] private CanvasGroup journalPanel;
+
+        [Header("Events")]
+        [SerializeField] private UnityEvent onClosed = new UnityEvent();
 
         private float previousTimeScale = 1f;
 
@@ -71,6 +75,9 @@ namespace Jamie.Gameplay
             SetVisible(false);
 
             Time.timeScale = previousTimeScale;
+
+            if (isActiveAndEnabled)
+                onClosed.Invoke();
         }
 
         private void SetVisible(bool visible)

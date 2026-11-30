@@ -1,6 +1,7 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.Rendering.Universal;
+using UnityEngine.Events;
 
 namespace Jamie.Gameplay
 {
@@ -32,6 +33,11 @@ namespace Jamie.Gameplay
         private Coroutine transition;
         private bool ready;
         private bool triggered;
+
+        [Header("Events")]
+        [SerializeField] private UnityEvent onOutageStarted = new UnityEvent();
+        [SerializeField] private UnityEvent onOutageCompleted = new UnityEvent();
+        [SerializeField] private UnityEvent onPowerRestored = new UnityEvent();
 
         public bool IsOutage { get; private set; }
         public bool HasTriggered => triggered;
@@ -89,6 +95,7 @@ namespace Jamie.Gameplay
 
             triggered = true;
             IsOutage = true;
+            onOutageStarted.Invoke();
             if (transition != null) StopCoroutine(transition);
             transition = StartCoroutine(FailPower());
             Debug.Log("[Power] Hospital outage; emergency route enabled.", this);
@@ -117,6 +124,7 @@ namespace Jamie.Gameplay
             flashlight.SetPowerAvailable(false);
             flashlight.SetInputBlocked(false);
             transition = null;
+            onOutageCompleted.Invoke();
         }
 
         public void RestorePower()
@@ -149,6 +157,7 @@ namespace Jamie.Gameplay
             SetHospital(1f);
             SetEmergency(0f);
             transition = null;
+            onPowerRestored.Invoke();
         }
 
         private void SetHospital(float multiplier)

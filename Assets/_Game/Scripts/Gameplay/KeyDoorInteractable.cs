@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Events;
 
 namespace Jamie.Gameplay
 {
@@ -20,6 +21,17 @@ namespace Jamie.Gameplay
         private PhaseDoorLock phaseLock;
         private bool unlocked;
 
+        [Header("Temporary Lock")]
+        [SerializeField] private UnityEvent onTemporaryLockedAttempt = new UnityEvent();
+        private bool temporarilyLocked;
+
+        public void SetTemporarilyLocked(bool locked)
+        {
+            temporarilyLocked = locked;
+            if (locked && door != null)
+                door.SetOpen(false);
+        }
+
         public override bool RequiresFlashlight =>
             requireFlashlight;
         public override bool HighlightWithoutFlashlight =>
@@ -29,7 +41,7 @@ namespace Jamie.Gameplay
         {
             get
             {
-                if (permanentlyLocked)
+                if (permanentlyLocked || temporarilyLocked)
                     return $"E - Examine {doorName} (locked)";
 
                 if (phaseLock != null && phaseLock.IsLocked)
@@ -60,6 +72,12 @@ namespace Jamie.Gameplay
         {
             if (!CanInteract(interactor))
                 return;
+
+            if (temporarilyLocked)
+            {
+                onTemporaryLockedAttempt.Invoke();
+                return;
+            }
 
             if (permanentlyLocked)
             {

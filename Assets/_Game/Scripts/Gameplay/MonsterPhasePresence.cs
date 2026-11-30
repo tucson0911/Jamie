@@ -9,6 +9,7 @@ namespace Jamie.Gameplay
         [SerializeField] private PhaseController phases;
 
         private CrawlerAI ai;
+        private MonsterMovementAudio movementAudio;
         private Collider2D bodyCollider;
 
         private Renderer[] visuals;
@@ -20,6 +21,7 @@ namespace Jamie.Gameplay
         private void Awake()
         {
             ai = GetComponent<CrawlerAI>();
+            movementAudio = GetComponent<MonsterMovementAudio>();
             bodyCollider = GetComponent<Collider2D>();
 
             if (phases == null)
@@ -70,7 +72,9 @@ namespace Jamie.Gameplay
             if (phases != null)
                 phases.PhaseChanged -= ApplyPhase;
 
-            SetVisible(true);
+            SetRenderersVisible(true);
+            if (movementAudio != null)
+                movementAudio.SetMuted(true);
 
             if (bodyCollider != null)
                 bodyCollider.isTrigger = originalIsTrigger;
@@ -96,6 +100,18 @@ namespace Jamie.Gameplay
             if (!ready)
                 return;
 
+            if (movementAudio != null)
+            {
+                movementAudio.SetMuted(
+                    phases.CurrentPhase == HospitalPhase.First &&
+                    !visible);
+            }
+
+            SetRenderersVisible(visible);
+        }
+
+        private void SetRenderersVisible(bool visible)
+        {
             for (int i = 0; i < visuals.Length; i++)
             {
                 if (visuals[i] != null)

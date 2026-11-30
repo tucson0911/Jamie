@@ -12,6 +12,7 @@ namespace Jamie.Gameplay
             "reception key";
 
         [SerializeField] private bool requireFlashlight;
+        [SerializeField] private JournalEntry journalEntry;
 
         public override string Prompt =>
             $"E - Pick up {displayName}";
@@ -47,6 +48,7 @@ namespace Jamie.Gameplay
             }
 
             inventory.Add(item);
+            GameSession.GetOrCreate().AddJournalEntry(journalEntry);
 
             gameObject.SetActive(false);
             Destroy(gameObject);

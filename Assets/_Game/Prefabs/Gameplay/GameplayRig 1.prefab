@@ -408,6 +408,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5760288939457153650, guid: 2f320afa53871f449b1e686c89a79cd2, type: 3}
+      propertyPath: walkSpeed
+      value: 4.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 5760288939457153650, guid: 2f320afa53871f449b1e686c89a79cd2, type: 3}
       propertyPath: viewCamera
       value: 
       objectReference: {fileID: 1397021199423664772}

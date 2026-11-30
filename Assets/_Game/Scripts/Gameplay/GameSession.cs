@@ -17,6 +17,17 @@ namespace Jamie.Gameplay
 
         private readonly HashSet<JournalEntry> collectedProps = new();
 
+        private readonly HashSet<string> playedDialogues = new();
+
+        public bool HasPlayedDialogue(string id) =>
+            !string.IsNullOrWhiteSpace(id) && playedDialogues.Contains(id);
+
+        public void MarkDialoguePlayed(string id)
+        {
+            if (!string.IsNullOrWhiteSpace(id))
+                playedDialogues.Add(id);
+        }
+
         public event Action JournalChanged;
 
         public bool HasFlashlight { get; private set; }

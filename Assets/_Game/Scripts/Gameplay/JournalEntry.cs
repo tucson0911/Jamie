@@ -19,6 +19,7 @@ namespace Jamie.Gameplay
         private string body;
 
         [SerializeField] private Sprite image;
+        [SerializeField] private Sprite backgroundSprite;
         [SerializeField] private JournalEntryCategory category;
 
         [SerializeField, Min(0)]
@@ -27,6 +28,7 @@ namespace Jamie.Gameplay
         public string Title => title;
         public string Body => body;
         public Sprite Image => image;
+        public Sprite BackgroundSprite => backgroundSprite;
         public JournalEntryCategory Category => category;
         public int SortOrder => sortOrder;
     }

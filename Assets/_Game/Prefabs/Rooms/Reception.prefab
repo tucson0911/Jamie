@@ -4278,6 +4278,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1061531427922800745, guid: b89a1af28ee26e949a4a2a34d69c12e8, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7430518918926203592}
+    - targetCorrespondingSourceObject: {fileID: 1061531427922800745, guid: b89a1af28ee26e949a4a2a34d69c12e8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5619868677498583946}
   m_SourcePrefab: {fileID: 100100000, guid: b89a1af28ee26e949a4a2a34d69c12e8, type: 3}
 --- !u!4 &1618212145876010433 stripped
 Transform:
@@ -4447,13 +4450,26 @@ MonoBehaviour:
     Last patient is logged May 2025.
 
 
-    Patient #207 *name blurred* is currently residing in room 502. '
+    Patient
+    #207 *name blurred* is currently residing in room 502. '
   noteImage: {fileID: -9076402110922831160, guid: d9b93caf6790792468d1c40706adde12, type: 3}
   noteImageWidth: 0
   noteImageHeight: 0
   onFinishedReading:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 5619868677498583946}
+        m_TargetAssemblyTypeName: Jamie.Gameplay.DialogueTrigger, Assembly-CSharp
+        m_MethodName: Play
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &7430518918926203592
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4486,3 +4502,22 @@ MonoBehaviour:
   - {fileID: 3229009367576427505}
   boundaryInset: 0.1
   priority: 10
+--- !u!114 &5619868677498583946
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8839953580801779089}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a4cab17d62d47dbb597e46816fb8e56, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.DialogueTrigger
+  dialoguePlayer: {fileID: 0}
+  sequences:
+  - {fileID: 11400000, guid: 8df34759a8747a74a83857aea92f30fa, type: 2}
+  playOnSceneStart: 0
+  playOnPlayerEntry: 0
+  firstPhase: 1
+  lastPhase: 2
