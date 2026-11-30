@@ -39,6 +39,22 @@ namespace Jamie
 
         public bool CanSeePoint(Vector2 point)
         {
+            return CanSeePoint(point, null);
+        }
+
+        public bool CanSeeTarget(Transform target)
+        {
+            return target != null && CanSeePoint(target.position, target);
+        }
+
+        public bool HasClearLineTo(Transform target)
+        {
+            return isActiveAndEnabled && target != null &&
+                HasClearLineTo(target.position, target);
+        }
+
+        private bool CanSeePoint(Vector2 point, Transform target)
+        {
             if (!isActiveAndEnabled ||
                 visionCone == null ||
                 !visionCone.isActiveAndEnabled)
@@ -59,6 +75,11 @@ namespace Jamie
                 return false;
             }
 
+            return HasClearLineTo(point, target);
+        }
+
+        private bool HasClearLineTo(Vector2 point, Transform target)
+        {
             ContactFilter2D filter = new();
             filter.SetLayerMask(obstacleLayers);
             filter.useTriggers = false;
@@ -76,7 +97,10 @@ namespace Jamie
                 Transform obstacle = hit.transform;
 
                 if (obstacle == transform ||
-                    obstacle.IsChildOf(transform))
+                    obstacle.IsChildOf(transform) ||
+                    (target != null &&
+                        (obstacle == target || obstacle.IsChildOf(target) ||
+                            target.IsChildOf(obstacle))))
                 {
                     continue;
                 }

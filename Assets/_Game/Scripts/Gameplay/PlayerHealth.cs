@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using UnityEngine.Events;
 
 namespace Jamie.Gameplay
 {
@@ -14,6 +15,8 @@ namespace Jamie.Gameplay
 
         [SerializeField, Min(0f)]
         private float damageCooldownSeconds = 1f;
+        [Header("Death")]
+        [SerializeField] private UnityEvent onDepleted = new UnityEvent();
 
         private float nextDamageTime;
 
@@ -42,6 +45,7 @@ namespace Jamie.Gameplay
         public void TakeDamage(float amount)
         {
             if (!isActiveAndEnabled ||
+                CurrentHealth <= 0f ||
                 Time.timeScale <= 0f ||
                 amount <= 0f ||
                 Time.time < nextDamageTime)
@@ -58,6 +62,10 @@ namespace Jamie.Gameplay
                 maxHealth);
 
             HealthChanged?.Invoke();
+            if (CurrentHealth <= 0f)
+            {
+                onDepleted.Invoke();
+            }
         }
 
         public void RestoreFull()

@@ -1799,6 +1799,23 @@ Transform:
   - {fileID: 1688163898323489780}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1920542264298042571
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6876275595899978467}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9241370cff89495bbdd798d25c0a8aad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.RoomNameArea
+  roomName: 501
+  floors:
+  - {fileID: 6762295767603964413}
+  boundaryInset: 0.1
+  priority: 10
 --- !u!1 &7481154546746887142
 GameObject:
   m_ObjectHideFlags: 0
@@ -2453,6 +2470,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8518320170296033266}
     m_Modifications:
+    - target: {fileID: 937037830302067750, guid: a776699a3a4beb379882e934ea65712e, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1307264218713918311, guid: a776699a3a4beb379882e934ea65712e, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -2501,10 +2522,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 90
       objectReference: {fileID: 0}
-    - target: {fileID: 937037830302067750, guid: a776699a3a4beb379882e934ea65712e, type: 3}
-      propertyPath: m_Enabled
-      value: 0
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2515,12 +2532,6 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 3922485904592158549, guid: a776699a3a4beb379882e934ea65712e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1876970780480235096}
-    - targetCorrespondingSourceObject: {fileID: 3922485904592158549, guid: a776699a3a4beb379882e934ea65712e, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 6904765239089871200}
-    - targetCorrespondingSourceObject: {fileID: 3922485904592158549, guid: a776699a3a4beb379882e934ea65712e, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 775839871857437503}
   m_SourcePrefab: {fileID: 100100000, guid: a776699a3a4beb379882e934ea65712e, type: 3}
 --- !u!1 &4101009760949569067 stripped
 GameObject:
@@ -2564,98 +2575,6 @@ MonoBehaviour:
   displayName: Medical Cabinet
   requireFlashlight: 1
   collectAfterReading: 0
---- !u!61 &6904765239089871200
-BoxCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4101009760949569067}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1.52, y: 1}
-    newSize: {x: 1.52, y: 1}
-    adaptiveTilingThreshold: 0.5
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Size: {x: 1.52, y: 1}
-  m_EdgeRadius: 0
---- !u!61 &775839871857437503
-BoxCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4101009760949569067}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 1
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1.52, y: 1}
-    newSize: {x: 1.52, y: 1}
-    adaptiveTilingThreshold: 0.5
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Size: {x: 2.21, y: 2.49}
-  m_EdgeRadius: 0
 --- !u!4 &6286888912060782866 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6465280809909067884, guid: a776699a3a4beb379882e934ea65712e, type: 3}
@@ -3307,20 +3226,3 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4940033950371060391, guid: 27f26177d20efe243ba3af659b14b74a, type: 3}
   m_PrefabInstance: {fileID: 9131267818065101332}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1920542264298042571
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6876275595899978467}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9241370cff89495bbdd798d25c0a8aad, type: 3}
-  m_Name:
-  m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.RoomNameArea
-  roomName: 501
-  floors:
-  - {fileID: 6762295767603964413}
-  boundaryInset: 0.1
-  priority: 10

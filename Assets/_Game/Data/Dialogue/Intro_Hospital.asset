@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 171fee60b39c47d982e6438cbe7288fd, type: 3}
+  m_Name: Intro_Hospital
+  m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.DialogueSequence
+  dialogueId: story.opening.hospital
+  playOncePerSession: 1
+  presentation: 1
+  lines:
+  - speaker: 
+    text: 'You find yourself in a hospital.
+
+      You wake up in a cold sweat in
+      a hospital bed.'
+    holdSeconds: 5.8
+  - speaker: 
+    text: "The voices echo in your head.\nJamie, Jamie\u2026"
+    holdSeconds: 3.8
+  - speaker: 
+    text: Watch out. Not everything is as it seems.
+    holdSeconds: 3.5
+  - speaker: 
+    text: 'Death is the narrative for exploration
+
+      and the revealer of truth.'
+    holdSeconds: 4.8
+  - speaker: 
+    text: Find Jamie.
+    holdSeconds: 2.5

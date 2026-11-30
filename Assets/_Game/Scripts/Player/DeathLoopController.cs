@@ -42,8 +42,6 @@ namespace Jamie
         public int DeathCount { get; private set; }
         public bool IsTransitioning { get; private set; }
 
-        private bool HasNextScene =>
-            !string.IsNullOrWhiteSpace(nextPhaseScene);
 
         private void Awake()
         {
@@ -90,6 +88,16 @@ namespace Jamie
         [ContextMenu("Begin Death (Play Mode)")]
         public void BeginDeath()
         {
+            BeginTransition(nextPhaseScene);
+        }
+
+        public void RestartCurrentPhase()
+        {
+            BeginTransition(gameObject.scene.name);
+        }
+
+        private void BeginTransition(string sceneToLoad)
+        {
             if (!Application.isPlaying ||
                 !ready || !isActiveAndEnabled ||
                 IsTransitioning || Time.timeScale <= 0f)
@@ -97,11 +105,11 @@ namespace Jamie
                 return;
             }
 
-            if (HasNextScene &&
-                !Application.CanStreamedLevelBeLoaded(nextPhaseScene))
+            if (!string.IsNullOrWhiteSpace(sceneToLoad) &&
+                !Application.CanStreamedLevelBeLoaded(sceneToLoad))
             {
                 Debug.LogError(
-                    $"Cannot load '{nextPhaseScene}'. " +
+                    $"Cannot load '{sceneToLoad}'. " +
                     "Add it to the enabled Build Profiles scene list.", this);
                 return;
             }
@@ -111,10 +119,10 @@ namespace Jamie
             Time.timeScale = 0f;
             fadeOverlay.blocksRaycasts = true;
 
-            StartCoroutine(DeathSequence());
+            StartCoroutine(DeathSequence(sceneToLoad));
         }
 
-        private IEnumerator DeathSequence()
+        private IEnumerator DeathSequence(string sceneToLoad)
         {
             yield return FadeTo(1f, fadeOutSeconds);
             onBlackReached.Invoke();
@@ -125,18 +133,18 @@ namespace Jamie
                     beforeRespawnHoldSeconds);
             }
 
-            if (HasNextScene)
+            if (!string.IsNullOrWhiteSpace(sceneToLoad))
             {
                 GameSession.GetOrCreate().PrepareSceneChange(
-                    nextPhaseScene, timeScaleBeforeDeath);
+                    sceneToLoad, timeScaleBeforeDeath);
 
                 loadingNextScene = true;
 
                 Debug.Log(
-                    $"[DeathLoop] Loading {nextPhaseScene}.", this);
+                    $"[DeathLoop] Loading {sceneToLoad}.", this);
 
                 yield return SceneManager.LoadSceneAsync(
-                    nextPhaseScene, LoadSceneMode.Single);
+                    sceneToLoad, LoadSceneMode.Single);
 
                 yield break;
             }

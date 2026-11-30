@@ -13,6 +13,9 @@ public class NoteManager : MonoBehaviour
     [SerializeField] private TextMeshProUGUI bodyTextField = null;
     [SerializeField] private Button closeButton = null;
     [SerializeField] private Image noteUIImage = null;
+    [SerializeField] private Image backgroundImage = null;
+
+    private Sprite defaultBackgroundSprite;
 
     private float timeScaleBeforeReading = 1f;
 
@@ -28,6 +31,8 @@ public class NoteManager : MonoBehaviour
         }
 
         Instance = this;
+        if (backgroundImage != null)
+            defaultBackgroundSprite = backgroundImage.sprite;
     }
 
     private void Start()
@@ -56,6 +61,12 @@ public class NoteManager : MonoBehaviour
         CurrentNote = note;
         IsOpen = true;
         timeScaleBeforeReading = Time.timeScale;
+        if (backgroundImage != null)
+        {
+            Sprite background = note.journalEntry != null ? note.journalEntry.BackgroundSprite : null;
+
+            backgroundImage.sprite = background != null ? background : defaultBackgroundSprite;
+        }
 
         if (titleTextField != null)
             titleTextField.text = note.ContentTitle;
