@@ -7,6 +7,7 @@ public class RemoveHallway : MonoBehaviour
     [SerializeField] private Transform part_1;
     [SerializeField] private string triggerTag = "Player";
     [SerializeField] private float move_y = 160;
+    [SerializeField] private Transform jamie_crawler;
     private bool hasTriggered = false;
 
     private void OnTriggerEnter2D(Collider2D other) {
@@ -18,6 +19,13 @@ public class RemoveHallway : MonoBehaviour
 
         hasTriggered = true;
         ExecuteRemoveHallway();
+        EnableJamie();
+    }
+
+    private void EnableJamie() {
+        if (jamie_crawler != null) {
+            jamie_crawler.gameObject.SetActive(true);
+        }
     }
 
     public void ExecuteRemoveHallway() {
