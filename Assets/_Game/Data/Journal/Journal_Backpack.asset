@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Journal_Backpack
   m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.JournalEntry
   title: Hiking Rucksack
-  body: "There\u2019s a muddy rucksack. Looks packed and full of hiking supplies.
-    Someone must\u2019ve left it there.\r\n"
+  body: "There\u2019s a muddy rucksack. \n\nIt looks like it is full of hiking supplies.
+    \n\nJamie has a similar bag like this."
   image: {fileID: 0}
   category: 0
   sortOrder: 20

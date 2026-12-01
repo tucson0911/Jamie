@@ -54,6 +54,7 @@ namespace Jamie.Gameplay
             if (!isActiveAndEnabled ||
                 IsOpen ||
                 journalPanel == null ||
+                !GameSession.GetOrCreate().HasItem(ItemId.Journal) ||
                 Time.timeScale <= 0f)
             {
                 return;

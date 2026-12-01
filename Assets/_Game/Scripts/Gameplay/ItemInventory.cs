@@ -5,7 +5,8 @@ namespace Jamie.Gameplay
     public enum ItemId
     {
         ReceptionKey = 1,
-        Room502Key = 2
+        Room502Key = 2,
+        Journal = 3
     }
 
     [DisallowMultipleComponent]
