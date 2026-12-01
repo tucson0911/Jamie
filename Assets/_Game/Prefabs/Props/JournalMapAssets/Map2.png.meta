@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 7ddffaebca039f043a98e95d8b72c047
+guid: d82273c0089f22c49babed09a22825be
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8570159813696502819
-    second: Journal2_0
+      213: -672569068813456947
+    second: Map2_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Journal2_0
+      name: Map2_0
       rect:
         serializedVersion: 2
-        x: 8
+        x: 0
         y: 0
-        width: 134
-        height: 84
+        width: 250
+        height: 150
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 32c35b3a1f25fe670800000000000000
-      internalID: 8570159813696502819
+      spriteID: dc9657ecefd8aa6f0800000000000000
+      internalID: -672569068813456947
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Journal2_0: 8570159813696502819
+      Map2_0: -672569068813456947
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
