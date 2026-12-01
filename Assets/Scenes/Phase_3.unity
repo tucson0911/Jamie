@@ -22522,18 +22522,6 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: null
       objectReference: {fileID: 2100000, guid: 967dd81008e4c7e4e9dcadf21fc8056f, type: 2}
-    - target: {fileID: 3545809775714174310, guid: 0aa4e8990e67e1d70993e85b08165bef, type: 3}
-      propertyPath: m_SortingLayer
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 3545809775714174310, guid: 0aa4e8990e67e1d70993e85b08165bef, type: 3}
-      propertyPath: m_SortingLayerID
-      value: 1083348519
-      objectReference: {fileID: 0}
-    - target: {fileID: 3545809775714174310, guid: 0aa4e8990e67e1d70993e85b08165bef, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     - target: {fileID: 4003967878956808964, guid: 0aa4e8990e67e1d70993e85b08165bef, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: null
@@ -48715,18 +48703,6 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: null
       objectReference: {fileID: 2100000, guid: 967dd81008e4c7e4e9dcadf21fc8056f, type: 2}
-    - target: {fileID: 3545809775714174310, guid: 0aa4e8990e67e1d70993e85b08165bef, type: 3}
-      propertyPath: m_SortingLayer
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 3545809775714174310, guid: 0aa4e8990e67e1d70993e85b08165bef, type: 3}
-      propertyPath: m_SortingLayerID
-      value: 1083348519
-      objectReference: {fileID: 0}
-    - target: {fileID: 3545809775714174310, guid: 0aa4e8990e67e1d70993e85b08165bef, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     - target: {fileID: 4003967878956808964, guid: 0aa4e8990e67e1d70993e85b08165bef, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: null
@@ -94070,6 +94046,14 @@ PrefabInstance:
     - target: {fileID: 6185066035742872950, guid: 326573f62764ac443910055b48bd4586, type: 3}
       propertyPath: m_AnchorMin.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 966893097374868628, guid: 326573f62764ac443910055b48bd4586, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 21300000, guid: f3ff94fac8e79414a8a4319cba81c5ba, type: 3}
+    - target: {fileID: 966893097374868628, guid: 326573f62764ac443910055b48bd4586, type: 3}
+      propertyPath: m_PreserveAspect
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

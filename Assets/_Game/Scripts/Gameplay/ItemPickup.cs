@@ -14,15 +14,38 @@ namespace Jamie.Gameplay
         [SerializeField] private bool requireFlashlight;
         [SerializeField] private JournalEntry journalEntry;
 
+        private GameSession session;
+
         public override string Prompt =>
             $"E - Pick up {displayName}";
 
         public override bool RequiresFlashlight =>
             requireFlashlight;
 
+        public override bool HighlightWithoutFlashlight =>
+            !RequiresFlashlight;
+
         private void OnEnable()
         {
-            if (GameSession.GetOrCreate().HasItem(item))
+            session = GameSession.GetOrCreate();
+            if (session.HasItem(item))
+            {
+                gameObject.SetActive(false);
+                return;
+            }
+
+            session.ItemCollected += OnItemCollected;
+        }
+
+        private void OnDisable()
+        {
+            if (session != null)
+                session.ItemCollected -= OnItemCollected;
+        }
+
+        private void OnItemCollected(ItemId collected)
+        {
+            if (collected == item)
                 gameObject.SetActive(false);
         }
 

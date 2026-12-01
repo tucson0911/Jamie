@@ -29,6 +29,7 @@ namespace Jamie.Gameplay
         }
 
         public event Action JournalChanged;
+        public event Action<ItemId> ItemCollected;
 
         public bool HasFlashlight { get; private set; }
 
@@ -106,7 +107,11 @@ namespace Jamie.Gameplay
 
         public bool AddItem(ItemId item)
         {
-            return items.Add(item);
+            if (!items.Add(item))
+                return false;
+
+            ItemCollected?.Invoke(item);
+            return true;
         }
 
         public void CollectFlashlight()
