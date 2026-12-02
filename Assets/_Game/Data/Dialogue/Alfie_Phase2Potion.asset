@@ -17,6 +17,6 @@ MonoBehaviour:
   presentation: 0
   lines:
   - speaker: Alfie
-    text: Maybe it would be smart to have this just in case the monster attacks me
-      again.
+    text: A locked medicine case... Maybe there's something useful inside, if that
+      thing comes after me again.
     holdSeconds: 7

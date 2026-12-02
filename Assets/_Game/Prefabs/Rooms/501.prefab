@@ -2675,6 +2675,10 @@ PrefabInstance:
       value: OfficeChair
       objectReference: {fileID: 0}
     - target: {fileID: 537967608259480476, guid: 25992fcfa00c3567a9081833c98643bb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 537967608259480476, guid: 25992fcfa00c3567a9081833c98643bb, type: 3}
       propertyPath: m_ShadowMesh.m_LocalBounds.m_Center.x
       value: -0.0000076293945
       objectReference: {fileID: 0}

@@ -670,7 +670,7 @@ GameObject:
   - component: {fileID: 5917113126998085996}
   - component: {fileID: 1919232291532460070}
   m_Layer: 0
-  m_Name: ExperimenationRoom
+  m_Name: Examination Room
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3433,7 +3433,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9241370cff89495bbdd798d25c0a8aad, type: 3}
   m_Name:
   m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.RoomNameArea
-  roomName: Experiment
+  roomName: Examination
   floors:
   - {fileID: 3952859758236896968}
   boundaryInset: 0.1

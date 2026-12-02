@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &8222027968035611202
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 402712404485309193, guid: 8d43dd10a3b33c14ea1f2d66aff5466b, type: 3}
+      propertyPath: item
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 402712404485309193, guid: 8d43dd10a3b33c14ea1f2d66aff5466b, type: 3}
+      propertyPath: displayName
+      value: medicine case key
+      objectReference: {fileID: 0}
+    - target: {fileID: 402712404485309193, guid: 8d43dd10a3b33c14ea1f2d66aff5466b, type: 3}
+      propertyPath: journalEntry
+      value: 
+      objectReference: {fileID: 11400000, guid: 3b9a8bdd48be539489550bc75c73621b, type: 2}
+    - target: {fileID: 946947251768571440, guid: 8d43dd10a3b33c14ea1f2d66aff5466b, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
+    - target: {fileID: 2552889298960431845, guid: 8d43dd10a3b33c14ea1f2d66aff5466b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2552889298960431845, guid: 8d43dd10a3b33c14ea1f2d66aff5466b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2552889298960431845, guid: 8d43dd10a3b33c14ea1f2d66aff5466b, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2552889298960431845, guid: 8d43dd10a3b33c14ea1f2d66aff5466b, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2552889298960431845, guid: 8d43dd10a3b33c14ea1f2d66aff5466b, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2552889298960431845, guid: 8d43dd10a3b33c14ea1f2d66aff5466b, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2552889298960431845, guid: 8d43dd10a3b33c14ea1f2d66aff5466b, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2552889298960431845, guid: 8d43dd10a3b33c14ea1f2d66aff5466b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2552889298960431845, guid: 8d43dd10a3b33c14ea1f2d66aff5466b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2552889298960431845, guid: 8d43dd10a3b33c14ea1f2d66aff5466b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5116628327356909824, guid: 8d43dd10a3b33c14ea1f2d66aff5466b, type: 3}
+      propertyPath: m_Size.x
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 5116628327356909824, guid: 8d43dd10a3b33c14ea1f2d66aff5466b, type: 3}
+      propertyPath: m_Size.y
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 8688292065278718291, guid: 8d43dd10a3b33c14ea1f2d66aff5466b, type: 3}
+      propertyPath: m_Name
+      value: MedicineCaseKeyPickup
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 8d43dd10a3b33c14ea1f2d66aff5466b, type: 3}

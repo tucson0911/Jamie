@@ -16,6 +16,7 @@ public class NoteManager : MonoBehaviour
     [SerializeField] private Image backgroundImage = null;
 
     private Sprite defaultBackgroundSprite;
+    private Vector2 defaultImageSize;
 
     private float timeScaleBeforeReading = 1f;
 
@@ -33,6 +34,9 @@ public class NoteManager : MonoBehaviour
         Instance = this;
         if (backgroundImage != null)
             defaultBackgroundSprite = backgroundImage.sprite;
+
+        if (noteUIImage != null)
+            defaultImageSize = noteUIImage.rectTransform.sizeDelta;
     }
 
     private void Start()
@@ -84,7 +88,7 @@ public class NoteManager : MonoBehaviour
             {
                 noteUIImage.sprite = image;
 
-                Vector2 size = noteUIImage.rectTransform.sizeDelta;
+                Vector2 size = defaultImageSize;
 
                 if (note.noteImageWidth > 0f)
                     size.x = note.noteImageWidth;

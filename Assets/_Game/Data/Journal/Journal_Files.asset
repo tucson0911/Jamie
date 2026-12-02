@@ -13,12 +13,12 @@ MonoBehaviour:
   m_Name: Journal_Files
   m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.JournalEntry
   title: Patient's Files
-  body: "You open the sealed file and read the patient's name. \n\nJamie Hill\nAged
-    32\nDiagnose: Lymphoma\nStage 3\n\nDays spent in St Mary Hospital: 72\n\nNumber
-    of Experiments executed: 5\n\nSuccessful treatments: 0\n\nCurrent State: Heavy
-    breathing, difficulty walking, appearance significantly altered, having hallucinations
-    due to the heavy medication, appetite increased \n\nNext Test: Hemostatil Dosage
-    (50 ml) "
+  body: "Jamie Hill\nAged 32\nDiagnose: Lymphoma\nStage 3\n\nDays spent in St Mary
+    Hospital: 72\n\nNumber of Experiments executed: 5\n\nSuccessful treatments: 0\n\nCurrent
+    State: Heavy breathing, difficulty walking, appearance significantly altered,
+    having hallucinations due to the heavy medication, appetite increased \n\nNext
+    Test: Hemostatil Dosage (50 ml) "
   image: {fileID: 0}
+  backgroundSprite: {fileID: 0}
   category: 0
   sortOrder: 20
