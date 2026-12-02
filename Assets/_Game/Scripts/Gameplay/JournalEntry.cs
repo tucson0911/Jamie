@@ -19,6 +19,8 @@ namespace Jamie.Gameplay
         private string body;
 
         [SerializeField] private Sprite image;
+        [SerializeField, Min(0f), Tooltip("Image height inside the journal, in UI units. Leave 0 to use the journal's default height.")]
+        private float imageHeight;
         [SerializeField] private Sprite backgroundSprite;
         [SerializeField] private JournalEntryCategory category;
 
@@ -28,6 +30,7 @@ namespace Jamie.Gameplay
         public string Title => title;
         public string Body => body;
         public Sprite Image => image;
+        public float ImageHeight => imageHeight;
         public Sprite BackgroundSprite => backgroundSprite;
         public JournalEntryCategory Category => category;
         public int SortOrder => sortOrder;

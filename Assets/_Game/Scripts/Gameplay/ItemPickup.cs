@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Events;
 
 namespace Jamie.Gameplay
 {
@@ -13,6 +14,9 @@ namespace Jamie.Gameplay
 
         [SerializeField] private bool requireFlashlight;
         [SerializeField] private JournalEntry journalEntry;
+
+        [Header("After Collection")]
+        [SerializeField] private UnityEvent onCollected = new UnityEvent();
 
         private GameSession session;
 
@@ -72,6 +76,7 @@ namespace Jamie.Gameplay
 
             inventory.Add(item);
             GameSession.GetOrCreate().AddJournalEntry(journalEntry);
+            onCollected.Invoke();
 
             gameObject.SetActive(false);
             Destroy(gameObject);

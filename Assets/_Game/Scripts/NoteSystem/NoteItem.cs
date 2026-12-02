@@ -15,7 +15,12 @@ public class NoteItem : MonoBehaviour
     public string noteBody;
 
     public Sprite noteImage;
+
+    [Header("Popup image size")]
+    [Min(0f), Tooltip("Width of the image beside the opened note, in UI units. Leave 0 to use ContentImage's default width. Also applies when a Journal Entry is assigned.")]
     public float noteImageWidth;
+
+    [Min(0f), Tooltip("Height of the image beside the opened note, in UI units. Leave 0 to use ContentImage's default height. Also applies when a Journal Entry is assigned.")]
     public float noteImageHeight;
 
     [Header("After Reading")]

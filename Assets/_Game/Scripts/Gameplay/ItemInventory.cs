@@ -6,7 +6,8 @@ namespace Jamie.Gameplay
     {
         ReceptionKey = 1,
         Room502Key = 2,
-        Journal = 3
+        Journal = 3,
+        MedicineCaseKey = 4
     }
 
     [DisallowMultipleComponent]

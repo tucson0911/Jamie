@@ -17,5 +17,5 @@ MonoBehaviour:
   presentation: 0
   lines:
   - speaker: Alfie
-    text: What is this monster doing here? I need to be careful now.
+    text: 'What is this monster doing here? '
     holdSeconds: 6.5

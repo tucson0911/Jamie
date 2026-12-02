@@ -75,18 +75,23 @@ namespace Jamie.Gameplay
 
             if (temporarilyLocked)
             {
+                LockedFeedback();
                 onTemporaryLockedAttempt.Invoke();
                 return;
             }
 
             if (permanentlyLocked)
             {
+                LockedFeedback();
                 Debug.Log($"[Door] The {doorName} is locked.", this);
                 return;
             }
 
             if (phaseLock != null && !phaseLock.TryAccess())
-                return;    
+            {
+                LockedFeedback();
+                return;
+            }
 
             if (needsKey && !unlocked)
             {
@@ -95,6 +100,7 @@ namespace Jamie.Gameplay
 
                 if (inventory == null || !inventory.Has(requiredItem))
                 {
+                    LockedFeedback();
                     Debug.Log(
                         $"[Door] The {doorName} is locked. Find its key.",
                         this);
@@ -105,6 +111,13 @@ namespace Jamie.Gameplay
             }
 
             door.SetOpen(!door.IsOpen);
+        }
+
+        private static void LockedFeedback()
+        {
+            Camera camera = Camera.main;
+            if (camera != null && camera.TryGetComponent<CameraShake>(out var shake))
+                shake.Shake();
         }
     }
 }

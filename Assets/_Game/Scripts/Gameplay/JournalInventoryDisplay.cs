@@ -23,9 +23,14 @@ namespace Jamie.Gameplay
         private readonly List<Button> buttons = new();
         private GameSession session;
         private bool ready;
+        private LayoutElement entryImageLayout;
+        private float defaultImageHeight;
 
         private void Awake()
         {
+            if (entryImage != null)
+                entryImageLayout = entryImage.GetComponent<LayoutElement>();
+
             ready =
                 entryScroll != null &&
                 entryScroll.content != null &&
@@ -39,18 +44,20 @@ namespace Jamie.Gameplay
                 entryTitle != null &&
                 entryBody != null &&
                 entryImage != null &&
+                entryImageLayout != null &&
                 backButton != null;
 
             if (!ready)
             {
                 Debug.LogError(
-                    "Assign all JournalInventoryDisplay references.",
+                    "Assign all JournalInventoryDisplay references and add a LayoutElement to EntryImage.",
                     this);
 
                 enabled = false;
                 return;
             }
 
+            defaultImageHeight = entryImageLayout.preferredHeight;
             entryButtonTemplate.gameObject.SetActive(false);
             emptyLabel.text = "Nothing collected yet.";
             backButton.onClick.AddListener(ShowList);
@@ -124,6 +131,9 @@ namespace Jamie.Gameplay
             entryBody.text = entry.Body;
 
             entryImage.sprite = entry.Image;
+            entryImageLayout.preferredHeight = entry.ImageHeight > 0f
+                ? entry.ImageHeight
+                : defaultImageHeight;
             entryImage.preserveAspect = true;
             entryImage.gameObject.SetActive(entry.Image != null);
 
