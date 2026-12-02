@@ -711,6 +711,23 @@ Transform:
   - {fileID: 2898271568735529690}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1919232291532460070
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5083044366831299394}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9241370cff89495bbdd798d25c0a8aad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.RoomNameArea
+  roomName: Experiment
+  floors:
+  - {fileID: 3952859758236896968}
+  boundaryInset: 0.1
+  priority: 10
 --- !u!1 &5089533502790920795
 GameObject:
   m_ObjectHideFlags: 0
@@ -1507,6 +1524,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 5917113126998085996}
     m_Modifications:
+    - target: {fileID: 2768953591384316392, guid: 0dcb9a2836bd08333a7e0c50ff0d171d, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5340006459647414209, guid: 0dcb9a2836bd08333a7e0c50ff0d171d, type: 3}
       propertyPath: m_LocalPosition.x
       value: -2.8230293
@@ -1548,16 +1569,12 @@ PrefabInstance:
       value: 33.222
       objectReference: {fileID: 0}
     - target: {fileID: 6397000952963226537, guid: 0dcb9a2836bd08333a7e0c50ff0d171d, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     - target: {fileID: 6828418422338783296, guid: 0dcb9a2836bd08333a7e0c50ff0d171d, type: 3}
       propertyPath: m_Name
       value: Strap down table
-      objectReference: {fileID: 0}
-    - target: {fileID: 2768953591384316392, guid: 0dcb9a2836bd08333a7e0c50ff0d171d, type: 3}
-      propertyPath: m_Enabled
-      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1696,7 +1713,7 @@ PrefabInstance:
       value: 90
       objectReference: {fileID: 0}
     - target: {fileID: 1055976244963780518, guid: ff2672549ee6202028a6455733e07634, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     - target: {fileID: 2731218672072672228, guid: ff2672549ee6202028a6455733e07634, type: 3}
@@ -1733,8 +1750,12 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 5917113126998085996}
     m_Modifications:
+    - target: {fileID: 3818043933095757752, guid: 2618ed27bf5ae42adb1a8a699c13bfd7, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4185571122402023611, guid: 2618ed27bf5ae42adb1a8a699c13bfd7, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     - target: {fileID: 6296317416584565473, guid: 2618ed27bf5ae42adb1a8a699c13bfd7, type: 3}
@@ -1780,10 +1801,6 @@ PrefabInstance:
     - target: {fileID: 6818022030876796563, guid: 2618ed27bf5ae42adb1a8a699c13bfd7, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 90.179
-      objectReference: {fileID: 0}
-    - target: {fileID: 3818043933095757752, guid: 2618ed27bf5ae42adb1a8a699c13bfd7, type: 3}
-      propertyPath: m_Enabled
-      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1857,8 +1874,12 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 5917113126998085996}
     m_Modifications:
+    - target: {fileID: 937037830302067750, guid: a776699a3a4beb379882e934ea65712e, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1307264218713918311, guid: a776699a3a4beb379882e934ea65712e, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     - target: {fileID: 3922485904592158549, guid: a776699a3a4beb379882e934ea65712e, type: 3}
@@ -1904,10 +1925,6 @@ PrefabInstance:
     - target: {fileID: 6465280809909067884, guid: a776699a3a4beb379882e934ea65712e, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
-      objectReference: {fileID: 0}
-    - target: {fileID: 937037830302067750, guid: a776699a3a4beb379882e934ea65712e, type: 3}
-      propertyPath: m_Enabled
-      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1985,6 +2002,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CornerDesk2
       objectReference: {fileID: 0}
+    - target: {fileID: 3255384831270071753, guid: 0dbc2132384c9d2a3a3078ec41c58a8d, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7655890810655818561, guid: 0dbc2132384c9d2a3a3078ec41c58a8d, type: 3}
       propertyPath: m_LocalPosition.x
       value: -4.2967625
@@ -2026,13 +2047,9 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7857619595583928560, guid: 0dbc2132384c9d2a3a3078ec41c58a8d, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
-    - target: {fileID: 3255384831270071753, guid: 0dbc2132384c9d2a3a3078ec41c58a8d, type: 3}
-      propertyPath: m_Enabled
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 7905658404670378828, guid: 0dbc2132384c9d2a3a3078ec41c58a8d, type: 3}
       propertyPath: m_Enabled
       value: 0
@@ -2163,9 +2180,13 @@ PrefabInstance:
       value: Jamie asset 5_21
       objectReference: {fileID: 0}
     - target: {fileID: 1424411805774562818, guid: 32e86db13b19b09028c8637d3dcc9f16, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
+    - target: {fileID: 5924889847698000024, guid: 32e86db13b19b09028c8637d3dcc9f16, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5977950128870239556, guid: 32e86db13b19b09028c8637d3dcc9f16, type: 3}
       propertyPath: m_LocalPosition.x
       value: -3.67
@@ -2205,10 +2226,6 @@ PrefabInstance:
     - target: {fileID: 5977950128870239556, guid: 32e86db13b19b09028c8637d3dcc9f16, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: -180
-      objectReference: {fileID: 0}
-    - target: {fileID: 5924889847698000024, guid: 32e86db13b19b09028c8637d3dcc9f16, type: 3}
-      propertyPath: m_Enabled
-      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2283,7 +2300,7 @@ PrefabInstance:
     m_TransformParent: {fileID: 5917113126998085996}
     m_Modifications:
     - target: {fileID: 17587679533110093, guid: 93aed3aca7c979dee84a21e8a4a0fcc2, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     - target: {fileID: 844444804046032082, guid: 93aed3aca7c979dee84a21e8a4a0fcc2, type: 3}
@@ -2401,7 +2418,7 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7810180896094584873, guid: 0c5d632979a0c9ae6a0cebe73b1fd12e, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     m_RemovedComponents: []
@@ -2427,7 +2444,7 @@ PrefabInstance:
       value: Jamie asset 5_15
       objectReference: {fileID: 0}
     - target: {fileID: 5237106581049292887, guid: 6eab44c73df5df9cba726c0d3b6eab19, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     - target: {fileID: 7140060222246470409, guid: 6eab44c73df5df9cba726c0d3b6eab19, type: 3}
@@ -2497,8 +2514,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NoteItem
   journalEntry: {fileID: 11400000, guid: 79370df212e4fdb4c81deda8f6bd53e3, type: 2}
   noteTitle: Plea for Shut Down
-  noteBody: Looks like paper from Health Control Embassy. Seems that they wanted to
-    shut this place down because of the "unorthodox experiments" this hospital practised.
+  noteBody: Looks like paper from Health Control Embassy. Seems that they wanted
+    to shut this place down because of the "unorthodox experiments" this hospital
+    practised.
   noteImage: {fileID: 0}
   noteImageWidth: 0
   noteImageHeight: 0
@@ -2527,7 +2545,7 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5981496192559359986, guid: 4b5e84f74b53c0c2dbe8a40b71c13a72, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     - target: {fileID: 8914373815941247321, guid: 4b5e84f74b53c0c2dbe8a40b71c13a72, type: 3}
@@ -2593,9 +2611,13 @@ PrefabInstance:
       value: Jamie asset 5_21 (1)
       objectReference: {fileID: 0}
     - target: {fileID: 1424411805774562818, guid: 32e86db13b19b09028c8637d3dcc9f16, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
+    - target: {fileID: 5924889847698000024, guid: 32e86db13b19b09028c8637d3dcc9f16, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5977950128870239556, guid: 32e86db13b19b09028c8637d3dcc9f16, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.48
@@ -2635,10 +2657,6 @@ PrefabInstance:
     - target: {fileID: 5977950128870239556, guid: 32e86db13b19b09028c8637d3dcc9f16, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: -180
-      objectReference: {fileID: 0}
-    - target: {fileID: 5924889847698000024, guid: 32e86db13b19b09028c8637d3dcc9f16, type: 3}
-      propertyPath: m_Enabled
-      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2721,7 +2739,7 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5981496192559359986, guid: 4b5e84f74b53c0c2dbe8a40b71c13a72, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     - target: {fileID: 8914373815941247321, guid: 4b5e84f74b53c0c2dbe8a40b71c13a72, type: 3}
@@ -2783,7 +2801,7 @@ PrefabInstance:
     m_TransformParent: {fileID: 5917113126998085996}
     m_Modifications:
     - target: {fileID: 150947507292586496, guid: 25992fcfa00c3567a9081833c98643bb, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     - target: {fileID: 387579727144187163, guid: 25992fcfa00c3567a9081833c98643bb, type: 3}
@@ -2852,12 +2870,16 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 5917113126998085996}
     m_Modifications:
+    - target: {fileID: 343972189859139877, guid: 6a1cb658534b34905b40b4ffd86f3fa7, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3148029691879077411, guid: 6a1cb658534b34905b40b4ffd86f3fa7, type: 3}
       propertyPath: m_Name
       value: Sink
       objectReference: {fileID: 0}
     - target: {fileID: 5106758326108097522, guid: 6a1cb658534b34905b40b4ffd86f3fa7, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     - target: {fileID: 8896581742512018135, guid: 6a1cb658534b34905b40b4ffd86f3fa7, type: 3}
@@ -2899,10 +2921,6 @@ PrefabInstance:
     - target: {fileID: 8896581742512018135, guid: 6a1cb658534b34905b40b4ffd86f3fa7, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
-      objectReference: {fileID: 0}
-    - target: {fileID: 343972189859139877, guid: 6a1cb658534b34905b40b4ffd86f3fa7, type: 3}
-      propertyPath: m_Enabled
-      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2976,8 +2994,12 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 5917113126998085996}
     m_Modifications:
+    - target: {fileID: 937037830302067750, guid: a776699a3a4beb379882e934ea65712e, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1307264218713918311, guid: a776699a3a4beb379882e934ea65712e, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     - target: {fileID: 3922485904592158549, guid: a776699a3a4beb379882e934ea65712e, type: 3}
@@ -3023,10 +3045,6 @@ PrefabInstance:
     - target: {fileID: 6465280809909067884, guid: a776699a3a4beb379882e934ea65712e, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
-      objectReference: {fileID: 0}
-    - target: {fileID: 937037830302067750, guid: a776699a3a4beb379882e934ea65712e, type: 3}
-      propertyPath: m_Enabled
-      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3101,7 +3119,7 @@ PrefabInstance:
     m_TransformParent: {fileID: 5917113126998085996}
     m_Modifications:
     - target: {fileID: 1963962428195471235, guid: e684cacf447d001fcbb27715d8782ad5, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     - target: {fileID: 3014822253733950045, guid: e684cacf447d001fcbb27715d8782ad5, type: 3}
@@ -3312,7 +3330,7 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5840763764143574409, guid: f516d469f2d7dba7ab3e2f4ad683b702, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 967dd81008e4c7e4e9dcadf21fc8056f, type: 2}
     m_RemovedComponents: []
@@ -3334,7 +3352,7 @@ PrefabInstance:
     m_TransformParent: {fileID: 5917113126998085996}
     m_Modifications:
     - target: {fileID: 207626631517419524, guid: c7b69c093ab0a73dc81ae2c21725df72, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     - target: {fileID: 4441147650219620514, guid: c7b69c093ab0a73dc81ae2c21725df72, type: 3}
@@ -3414,27 +3432,11 @@ MonoBehaviour:
   journalEntry: {fileID: 11400000, guid: 230673e5345372d4b94ccd18f7c1c2e3, type: 2}
   noteTitle: Polaroid Photograph
   noteBody: "Photographs of patients in the torture chair. \r\n\r\nThey don\u2019t
-    look like humans here either."
+    look like humans anymore. Their legs and arms look elongated. Their faces look
+    uncanny.  "
   noteImage: {fileID: 21300000, guid: 954e5231d17580641b80016b4821eb29, type: 3}
   noteImageWidth: 0
   noteImageHeight: 0
   onFinishedReading:
     m_PersistentCalls:
       m_Calls: []
---- !u!114 &1919232291532460070
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5083044366831299394}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9241370cff89495bbdd798d25c0a8aad, type: 3}
-  m_Name:
-  m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.RoomNameArea
-  roomName: Experiment
-  floors:
-  - {fileID: 3952859758236896968}
-  boundaryInset: 0.1
-  priority: 10

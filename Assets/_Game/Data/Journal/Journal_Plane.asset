@@ -16,6 +16,7 @@ MonoBehaviour:
   body: "I remember getting this plane on my birthday last year.\n\nJamie bought
     it for me as he knew I always wanted to be a pilot. \n\nI never wanted to be
     a part of this. "
-  image: {fileID: 0}
+  image: {fileID: 21300000, guid: 6e79f7196f3a2cb468d0d6994660e797, type: 3}
+  backgroundSprite: {fileID: 21300000, guid: bd478b74d33bc504d82b697182338543, type: 3}
   category: 0
   sortOrder: 20

@@ -19,5 +19,6 @@ MonoBehaviour:
     Clark. My dad always used to be proud
     of his surname. He was happy he had a son who will be able to carry his heritage. '
   image: {fileID: 0}
+  backgroundSprite: {fileID: 21300000, guid: bd478b74d33bc504d82b697182338543, type: 3}
   category: 0
   sortOrder: 20

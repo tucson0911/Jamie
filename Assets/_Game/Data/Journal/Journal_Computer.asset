@@ -15,6 +15,7 @@ MonoBehaviour:
   title: Old Computer
   body: "The laptop shows all the patient logs and the photographs from their patient
     room cameras. \n\nYou see them slowly turn into monsters day by day."
-  image: {fileID: 0}
+  image: {fileID: 21300000, guid: 555bb87cb9166b140bbd9d3981dbb11f, type: 3}
+  backgroundSprite: {fileID: 21300000, guid: ac3fee71eb61b844fa0fc9fb3a44c468, type: 3}
   category: 0
   sortOrder: 20

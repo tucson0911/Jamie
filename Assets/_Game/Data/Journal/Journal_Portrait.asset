@@ -16,7 +16,7 @@ MonoBehaviour:
   body: 'I remember the person in this photograph. That''s my dad in his doctor''s
     suit. Taking this photograph was one of the rare moments he would spend with
     me. '
-  image: {fileID: 0}
-  backgroundSprite: {fileID: 0}
+  image: {fileID: -1327197864541728564, guid: 3c903816418ab0347b58babb9d8e4337, type: 3}
+  backgroundSprite: {fileID: 21300000, guid: bd478b74d33bc504d82b697182338543, type: 3}
   category: 0
   sortOrder: 20

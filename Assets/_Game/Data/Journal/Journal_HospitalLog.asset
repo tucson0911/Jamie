@@ -12,10 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6c0ce2298f403d6408d5592d0c40c43c, type: 3}
   m_Name: Journal_HospitalLog
   m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.JournalEntry
-  title: Jamie's hospital history
+  title: Jamie's Log
   body: "Oh look, it's Jamie's log! \n\nThis isn't good at all. \n\nHis previous
     records show that he visited several hospitals before this. Looks like this was
     his last resort."
   image: {fileID: 0}
+  backgroundSprite: {fileID: 2679450770238305592, guid: d81f11a920ffbb13bb299ff0cbec18c8, type: 3}
   category: 0
   sortOrder: 20

@@ -23,6 +23,7 @@ MonoBehaviour:
     However, there''s still a big dark stain on it.
 
 '
-  image: {fileID: 0}
+  image: {fileID: 21300000, guid: 33fce31f6b6729942a2cf79e381982f3, type: 3}
+  backgroundSprite: {fileID: 21300000, guid: bc5fd551a11729b4fba37832823d35af, type: 3}
   category: 0
   sortOrder: 20

@@ -17,5 +17,6 @@ MonoBehaviour:
     and is used as a relaxant after a traumatic operation. \n\nPossible Side Effects:
     Prolonged and extremely deep sleep and dissociation."
   image: {fileID: 0}
+  backgroundSprite: {fileID: 21300000, guid: ac3fee71eb61b844fa0fc9fb3a44c468, type: 3}
   category: 0
   sortOrder: 20

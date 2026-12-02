@@ -139,6 +139,23 @@ Transform:
   - {fileID: 7818098588452919008}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5510063968963200609
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2134931017480525891}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9241370cff89495bbdd798d25c0a8aad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.RoomNameArea
+  roomName: Reception
+  floors:
+  - {fileID: 3229009367576427505}
+  boundaryInset: 0.1
+  priority: 10
 --- !u!1 &2597908242095561018
 GameObject:
   m_ObjectHideFlags: 0
@@ -1232,7 +1249,7 @@ MonoBehaviour:
   journalEntry: {fileID: 11400000, guid: d5a1b26ee1b17954b8158b9dfea4757b, type: 2}
   noteTitle: Newspaper
   noteBody: The famous victorain hospital sold to one of the most prestigious doctors
-    of this decade, Dr Smith. Although his background is mysterious, his cancer research
+    of this decade, Dr Clark. Although his background is mysterious, his cancer research
     is outstanding.
   noteImage: {fileID: 2391255840840876710, guid: db86c26d9f58fbb40b111a773aa86b11, type: 3}
   noteImageWidth: 0
@@ -1953,7 +1970,7 @@ PrefabInstance:
       value: Chair (24)
       objectReference: {fileID: 0}
     - target: {fileID: 7394865127018606099, guid: 780c4da85525173a4be4dc7b556ce82a, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     m_RemovedComponents: []
@@ -2019,7 +2036,7 @@ PrefabInstance:
       value: Chair (8)
       objectReference: {fileID: 0}
     - target: {fileID: 7394865127018606099, guid: 780c4da85525173a4be4dc7b556ce82a, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     m_RemovedComponents: []
@@ -2085,7 +2102,7 @@ PrefabInstance:
       value: Chair (4)
       objectReference: {fileID: 0}
     - target: {fileID: 7394865127018606099, guid: 780c4da85525173a4be4dc7b556ce82a, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     m_RemovedComponents: []
@@ -2151,7 +2168,7 @@ PrefabInstance:
       value: Chair (1)
       objectReference: {fileID: 0}
     - target: {fileID: 7394865127018606099, guid: 780c4da85525173a4be4dc7b556ce82a, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     m_RemovedComponents: []
@@ -2217,7 +2234,7 @@ PrefabInstance:
       value: Chair (13)
       objectReference: {fileID: 0}
     - target: {fileID: 7394865127018606099, guid: 780c4da85525173a4be4dc7b556ce82a, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     m_RemovedComponents: []
@@ -2283,7 +2300,7 @@ PrefabInstance:
       value: Chair (2)
       objectReference: {fileID: 0}
     - target: {fileID: 7394865127018606099, guid: 780c4da85525173a4be4dc7b556ce82a, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     m_RemovedComponents: []
@@ -2349,7 +2366,7 @@ PrefabInstance:
       value: Chair
       objectReference: {fileID: 0}
     - target: {fileID: 7394865127018606099, guid: 780c4da85525173a4be4dc7b556ce82a, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     m_RemovedComponents: []
@@ -2415,7 +2432,7 @@ PrefabInstance:
       value: Chair (26)
       objectReference: {fileID: 0}
     - target: {fileID: 7394865127018606099, guid: 780c4da85525173a4be4dc7b556ce82a, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     m_RemovedComponents: []
@@ -2481,7 +2498,7 @@ PrefabInstance:
       value: Chair (16)
       objectReference: {fileID: 0}
     - target: {fileID: 7394865127018606099, guid: 780c4da85525173a4be4dc7b556ce82a, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     m_RemovedComponents: []
@@ -2547,7 +2564,7 @@ PrefabInstance:
       value: Chair (22)
       objectReference: {fileID: 0}
     - target: {fileID: 7394865127018606099, guid: 780c4da85525173a4be4dc7b556ce82a, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     m_RemovedComponents: []
@@ -2569,7 +2586,7 @@ PrefabInstance:
     m_TransformParent: {fileID: 6144951451697752129}
     m_Modifications:
     - target: {fileID: 3028056340396525595, guid: 04d0b75248dad4930a3e07bad4c62b22, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     - target: {fileID: 7257700632456841236, guid: 04d0b75248dad4930a3e07bad4c62b22, type: 3}
@@ -2687,7 +2704,7 @@ PrefabInstance:
       value: Chair (3)
       objectReference: {fileID: 0}
     - target: {fileID: 7394865127018606099, guid: 780c4da85525173a4be4dc7b556ce82a, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     m_RemovedComponents: []
@@ -2753,7 +2770,7 @@ PrefabInstance:
       value: Chair (5)
       objectReference: {fileID: 0}
     - target: {fileID: 7394865127018606099, guid: 780c4da85525173a4be4dc7b556ce82a, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     m_RemovedComponents: []
@@ -2819,7 +2836,7 @@ PrefabInstance:
       value: Chair (15)
       objectReference: {fileID: 0}
     - target: {fileID: 7394865127018606099, guid: 780c4da85525173a4be4dc7b556ce82a, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     m_RemovedComponents: []
@@ -2885,7 +2902,7 @@ PrefabInstance:
       value: Chair (10)
       objectReference: {fileID: 0}
     - target: {fileID: 7394865127018606099, guid: 780c4da85525173a4be4dc7b556ce82a, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     m_RemovedComponents: []
@@ -2907,7 +2924,7 @@ PrefabInstance:
     m_TransformParent: {fileID: 6144951451697752129}
     m_Modifications:
     - target: {fileID: 2468959829914691415, guid: 65c9c0f52a3f821c78808642821ca0c7, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     - target: {fileID: 5880174946017103778, guid: 65c9c0f52a3f821c78808642821ca0c7, type: 3}
@@ -3075,7 +3092,7 @@ PrefabInstance:
       value: Chair (23)
       objectReference: {fileID: 0}
     - target: {fileID: 7394865127018606099, guid: 780c4da85525173a4be4dc7b556ce82a, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     m_RemovedComponents: []
@@ -3141,7 +3158,7 @@ PrefabInstance:
       value: Chair (11)
       objectReference: {fileID: 0}
     - target: {fileID: 7394865127018606099, guid: 780c4da85525173a4be4dc7b556ce82a, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     m_RemovedComponents: []
@@ -3207,7 +3224,7 @@ PrefabInstance:
       value: Chair (7)
       objectReference: {fileID: 0}
     - target: {fileID: 7394865127018606099, guid: 780c4da85525173a4be4dc7b556ce82a, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     m_RemovedComponents: []
@@ -3273,7 +3290,7 @@ PrefabInstance:
       value: Chair (25)
       objectReference: {fileID: 0}
     - target: {fileID: 7394865127018606099, guid: 780c4da85525173a4be4dc7b556ce82a, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     m_RemovedComponents: []
@@ -3339,7 +3356,7 @@ PrefabInstance:
       value: Chair (17)
       objectReference: {fileID: 0}
     - target: {fileID: 7394865127018606099, guid: 780c4da85525173a4be4dc7b556ce82a, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     m_RemovedComponents: []
@@ -3405,7 +3422,7 @@ PrefabInstance:
       value: Chair (21)
       objectReference: {fileID: 0}
     - target: {fileID: 7394865127018606099, guid: 780c4da85525173a4be4dc7b556ce82a, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     m_RemovedComponents: []
@@ -3471,7 +3488,7 @@ PrefabInstance:
       value: Chair (6)
       objectReference: {fileID: 0}
     - target: {fileID: 7394865127018606099, guid: 780c4da85525173a4be4dc7b556ce82a, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     m_RemovedComponents: []
@@ -3540,7 +3557,7 @@ PrefabInstance:
       value: Chair (20)
       objectReference: {fileID: 0}
     - target: {fileID: 7394865127018606099, guid: 780c4da85525173a4be4dc7b556ce82a, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     m_RemovedComponents: []
@@ -3606,7 +3623,7 @@ PrefabInstance:
       value: Chair (14)
       objectReference: {fileID: 0}
     - target: {fileID: 7394865127018606099, guid: 780c4da85525173a4be4dc7b556ce82a, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     m_RemovedComponents: []
@@ -3672,7 +3689,7 @@ PrefabInstance:
       value: Chair (12)
       objectReference: {fileID: 0}
     - target: {fileID: 7394865127018606099, guid: 780c4da85525173a4be4dc7b556ce82a, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     m_RemovedComponents: []
@@ -3738,7 +3755,7 @@ PrefabInstance:
       value: Chair (18)
       objectReference: {fileID: 0}
     - target: {fileID: 7394865127018606099, guid: 780c4da85525173a4be4dc7b556ce82a, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     m_RemovedComponents: []
@@ -3760,7 +3777,7 @@ PrefabInstance:
     m_TransformParent: {fileID: 6144951451697752129}
     m_Modifications:
     - target: {fileID: 4354663237475806725, guid: 1ccd07711d14fe931b72188ce2b60e15, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     - target: {fileID: 5263144065516974699, guid: 1ccd07711d14fe931b72188ce2b60e15, type: 3}
@@ -3870,7 +3887,7 @@ PrefabInstance:
       value: Chair (9)
       objectReference: {fileID: 0}
     - target: {fileID: 7394865127018606099, guid: 780c4da85525173a4be4dc7b556ce82a, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     m_RemovedComponents: []
@@ -3932,7 +3949,7 @@ PrefabInstance:
       value: -180
       objectReference: {fileID: 0}
     - target: {fileID: 1055976244963780518, guid: ff2672549ee6202028a6455733e07634, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     - target: {fileID: 2731218672072672228, guid: ff2672549ee6202028a6455733e07634, type: 3}
@@ -4014,7 +4031,7 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8419760993247292804, guid: 9d4f00854ba0f572789413d325d0768f, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     m_RemovedComponents: []
@@ -4109,7 +4126,7 @@ PrefabInstance:
       value: Chair (19)
       objectReference: {fileID: 0}
     - target: {fileID: 7394865127018606099, guid: 780c4da85525173a4be4dc7b556ce82a, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     m_RemovedComponents: []
@@ -4175,7 +4192,7 @@ PrefabInstance:
       value: Chair (27)
       objectReference: {fileID: 0}
     - target: {fileID: 7394865127018606099, guid: 780c4da85525173a4be4dc7b556ce82a, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     m_RemovedComponents: []
@@ -4204,9 +4221,17 @@ PrefabInstance:
       value: Corner Desk
       objectReference: {fileID: 0}
     - target: {fileID: 2571209093678180904, guid: b89a1af28ee26e949a4a2a34d69c12e8, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
+    - target: {fileID: 2656405584576699936, guid: b89a1af28ee26e949a4a2a34d69c12e8, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6938982301585840390, guid: b89a1af28ee26e949a4a2a34d69c12e8, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7089660428984782905, guid: b89a1af28ee26e949a4a2a34d69c12e8, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.97
@@ -4245,14 +4270,6 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7089660428984782905, guid: b89a1af28ee26e949a4a2a34d69c12e8, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2656405584576699936, guid: b89a1af28ee26e949a4a2a34d69c12e8, type: 3}
-      propertyPath: m_Enabled
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6938982301585840390, guid: b89a1af28ee26e949a4a2a34d69c12e8, type: 3}
-      propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8937828267438280618, guid: b89a1af28ee26e949a4a2a34d69c12e8, type: 3}
@@ -4485,23 +4502,6 @@ MonoBehaviour:
   displayName: Receptionist's Desk
   requireFlashlight: 1
   collectAfterReading: 0
---- !u!114 &5510063968963200609
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2134931017480525891}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9241370cff89495bbdd798d25c0a8aad, type: 3}
-  m_Name:
-  m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.RoomNameArea
-  roomName: Reception
-  floors:
-  - {fileID: 3229009367576427505}
-  boundaryInset: 0.1
-  priority: 10
 --- !u!114 &5619868677498583946
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4519,5 +4519,6 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 8df34759a8747a74a83857aea92f30fa, type: 2}
   playOnSceneStart: 0
   playOnPlayerEntry: 0
+  entryDoor: {fileID: 0}
   firstPhase: 1
   lastPhase: 2

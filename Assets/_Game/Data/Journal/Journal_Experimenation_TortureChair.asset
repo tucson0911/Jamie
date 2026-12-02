@@ -13,7 +13,8 @@ MonoBehaviour:
   m_Name: Journal_Experimenation_TortureChair
   m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.JournalEntry
   title: Pills lying on the floor
-  body: "An old steel chair with cuffs on hands and legs."
+  body: An old steel chair with cuffs on hands and legs.
   image: {fileID: 0}
+  backgroundSprite: {fileID: -4865216036549045232, guid: f49b5ddf669953d43ad57df5847ba25a, type: 3}
   category: 0
   sortOrder: 30

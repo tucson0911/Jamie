@@ -2179,7 +2179,7 @@ MonoBehaviour:
 
     A picture of his partner Ella in his
     wallet.'
-  noteImage: {fileID: 0}
+  noteImage: {fileID: 21300000, guid: 93a789277d8331b488e52fb8d57533f8, type: 3}
   noteImageWidth: 0
   noteImageHeight: 0
   onFinishedReading:

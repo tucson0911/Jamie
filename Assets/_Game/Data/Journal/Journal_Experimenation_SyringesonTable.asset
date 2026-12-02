@@ -12,8 +12,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6c0ce2298f403d6408d5592d0c40c43c, type: 3}
   m_Name: Journal_Experimenation_SyringesonTable
   m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.JournalEntry
-  title: Pills lying on the floor
-  body: "Old and rusty syringes.\n\nThey look awfully long and painful. "
-  image: {fileID: 0}
+  title: Syringes on Table
+  body: 'Old and rusty syringes.
+
+
+    They look awfully long and painful. '
+  image: {fileID: 21300000, guid: 5a553580a411c7e44b21df0c10fc4b8e, type: 3}
+  backgroundSprite: {fileID: 21300000, guid: bc5fd551a11729b4fba37832823d35af, type: 3}
   category: 0
   sortOrder: 30
