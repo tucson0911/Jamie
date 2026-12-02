@@ -8,7 +8,7 @@ namespace Jamie.Gameplay
     {
         [SerializeField] private PhaseController phases;
         [SerializeField] private MonsterPeekEncounter nurseDoorPeek;
-        
+
         [Header("Trigger Settings")]
         [Tooltip("The trigger zone GameObject to enable once the generator is started.")]
         [SerializeField] private GameObject triggerZoneToEnable;
@@ -20,7 +20,7 @@ namespace Jamie.Gameplay
 
         public bool IsPowered { get; private set; }
 
-        public override string Prompt => "E - Pick up";
+        public override string Prompt => "E - Pick up and put into generator";
 
         public override bool RequiresFlashlight => false;
 
