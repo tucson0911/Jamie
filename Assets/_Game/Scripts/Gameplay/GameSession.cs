@@ -44,6 +44,16 @@ namespace Jamie.Gameplay
             return instance;
         }
 
+        public static void ResetForNewGame()
+        {
+            if (instance == null)
+                return;
+
+            GameSession previousSession = instance;
+            instance = null;
+            Destroy(previousSession.gameObject);
+        }
+
         private void Awake()
         {
             if (instance != null && instance != this)

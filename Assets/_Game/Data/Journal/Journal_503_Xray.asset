@@ -12,8 +12,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6c0ce2298f403d6408d5592d0c40c43c, type: 3}
   m_Name: Journal_503_Xray
   m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.JournalEntry
-  title: "X - ray"
-  body: "Lung scan showing some abnormalities in both lungs.\n\nThere is some white mass covering both of them.\n\n"
-  image: {fileID: 0}
+  title: X - ray
+  body: 'Lung scan showing some abnormalities in both lungs.
+
+
+    There is some
+    white mass covering both of them.
+
+
+'
+  image: {fileID: 21300000, guid: 1947bf651fcea37419e77bec940b1d4c, type: 3}
+  backgroundSprite: {fileID: 0}
   category: 0
   sortOrder: 30
