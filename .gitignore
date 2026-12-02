@@ -79,7 +79,7 @@ crashlytics-build.properties
 !.env.example
 
 # Unity Version Control / Plastic workspace
-/.plastic/
+.plastic/
 /ignore.conf
 
 # FMOD
