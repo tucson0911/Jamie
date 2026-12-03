@@ -2,6 +2,7 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.Rendering.Universal;
 using UnityEngine.Events;
+using FMODUnity;
 
 namespace Jamie.Gameplay
 {
@@ -20,6 +21,8 @@ namespace Jamie.Gameplay
         [Header("Emergency Flicker")]
         [SerializeField]
         private Vector2 emergencyOnSeconds = new Vector2(0.1f, 0.25f);
+        [SerializeField] private GameObject alarmPlayer;
+        private StudioEventEmitter alarmEmitter;
 
         [SerializeField]
         private Vector2 emergencyOffSeconds = new Vector2(0.2f, 0.6f);
@@ -63,6 +66,14 @@ namespace Jamie.Gameplay
             ready = true;
         }
 
+        private void Start()
+        {
+            if (alarmPlayer != null)
+            {
+                alarmEmitter = alarmPlayer.GetComponent<StudioEventEmitter>();
+            }
+        }
+
         private void OnEnable()
         {
             if (phases != null)
@@ -103,6 +114,7 @@ namespace Jamie.Gameplay
 
         private IEnumerator FailPower()
         {
+            alarmEmitter.Play();
             bool wasOn = flashlight.IsOn;
             flashlight.SetInputBlocked(true);
             float elapsed = 0f;
@@ -129,6 +141,7 @@ namespace Jamie.Gameplay
 
         public void RestorePower()
         {
+            alarmEmitter.Stop();
             if (!ready || !isActiveAndEnabled) return;
             if (transition != null) StopCoroutine(transition);
             IsOutage = false;
