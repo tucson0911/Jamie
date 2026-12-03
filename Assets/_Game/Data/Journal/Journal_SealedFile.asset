@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c0ce2298f403d6408d5592d0c40c43c, type: 3}
+  m_Name: Journal_SealedFile
+  m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.JournalEntry
+  title: Sealed File
+  body: 'Jamie Hill
+
+    Aged 32
+
+    Diagnose: Lymphoma
+
+    Days spent in St Mary
+    Hospital: 72
+
+    Number of Experiments executed: 5
+
+    Successful treatments:
+    0
+
+
+    Current State: Heavy breathing, difficulty walking, having hallucinations
+    due to the heavy medication, altered appearance.'
+  image: {fileID: 0}
+  backgroundSprite: {fileID: 21300000, guid: bd478b74d33bc504d82b697182338543, type: 3}
+  category: 0
+  sortOrder: 20

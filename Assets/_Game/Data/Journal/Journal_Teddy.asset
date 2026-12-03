@@ -15,5 +15,6 @@ MonoBehaviour:
   title: Teddy Bear
   body: "Get well soon! I can't wait for you to be home again! \nLove, Elle "
   image: {fileID: -318973625387573850, guid: c179c87ef06c0ea42a7b938636e0edf5, type: 3}
+  backgroundSprite: {fileID: 21300000, guid: d81f11a920ffbb13bb299ff0cbec18c8, type: 3}
   category: 0
   sortOrder: 20

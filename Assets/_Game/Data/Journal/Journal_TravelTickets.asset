@@ -16,6 +16,7 @@ MonoBehaviour:
   body: "Machu Picchu (tickets expired 5th May 2025)\n\r\nJamie and I were supposed
     to travel together. We never managed to because of his illness. \n\nHe became
     too preoccupied with looking for the cure.\r\n"
-  image: {fileID: 0}
+  image: {fileID: 21300000, guid: e29ef74e7173444458bc9e589909d6b6, type: 3}
+  backgroundSprite: {fileID: 21300000, guid: bd478b74d33bc504d82b697182338543, type: 3}
   category: 0
   sortOrder: 20

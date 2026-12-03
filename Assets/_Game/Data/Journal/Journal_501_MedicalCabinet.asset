@@ -12,8 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6c0ce2298f403d6408d5592d0c40c43c, type: 3}
   m_Name: Journal_501_MedicalCabinet
   m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.JournalEntry
-  title: "Medical Cabinet "
-  body: "All pills are in foreign language. \n\nWhere can they possibly import them from?"
-  image: {fileID: 0}
+  title: 'Medical Cabinet '
+  body: "All pills are in foreign language. \n\nWhere can they possibly import them
+    from?"
+  image: {fileID: 21300000, guid: 45744add7aa6f5d438a662a1046cffca, type: 3}
+  backgroundSprite: {fileID: 21300000, guid: bd478b74d33bc504d82b697182338543, type: 3}
   category: 0
   sortOrder: 30

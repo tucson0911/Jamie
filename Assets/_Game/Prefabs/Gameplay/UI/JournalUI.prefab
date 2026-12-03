@@ -407,7 +407,7 @@ RectTransform:
   m_Father: {fileID: 3665415936632506168}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
+  m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 20, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -467,7 +467,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &7974470523283656372
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2015,7 +2015,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &5004619492689391790
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2117,7 +2117,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 3362788450769686413}
   m_HandleRect: {fileID: 2259463468197908057}
   m_Direction: 2
-  m_Value: 0
+  m_Value: 1
   m_Size: 1
   m_NumberOfSteps: 0
   m_OnValueChanged:
@@ -2156,7 +2156,7 @@ RectTransform:
   m_Father: {fileID: 1330337554995127968}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
+  m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 20, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -2526,7 +2526,7 @@ MonoBehaviour:
     m_VerticalOverflow: 0
     m_LineSpacing: 1
   m_Text: "CONTROLS\n\nWASD / Arrows \u2014 Move\nMouse \u2014 Look / Aim\nE \u2014
-    Interact\nF \u2014 Toggle flashlight\nTab \u2014 Journal\nEsc \u2014 Pause"
+    Interact\nF \u2014 Toggle flashlight\nTab \u2014 Journal"
 --- !u!1 &7519994845879802460
 GameObject:
   m_ObjectHideFlags: 0
@@ -2936,6 +2936,9 @@ MonoBehaviour:
   entryDoor: {fileID: 0}
   firstPhase: 2
   lastPhase: 2
+  onFinished:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &8387951496285757335
 GameObject:
   m_ObjectHideFlags: 0
@@ -2988,6 +2991,9 @@ MonoBehaviour:
   entryDoor: {fileID: 0}
   firstPhase: 3
   lastPhase: 3
+  onFinished:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &8797452271937166860
 GameObject:
   m_ObjectHideFlags: 0

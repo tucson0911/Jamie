@@ -12,8 +12,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6c0ce2298f403d6408d5592d0c40c43c, type: 3}
   m_Name: Journal_502_AlfieslettertoJamie
   m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.JournalEntry
-  title: "Alfie's letter to Jamie"
-  body: "Dear Jamie,\n\n\nI am getting worried about your sickness and wanted to help you out.\n\n\nMy family friend works at this hospital, and I managed to get you a free slot at the hospital. Their research methods are outstanding, and their success rate is 99%.\n\n\nPlease consider it. I am sending you their contacts. "
+  title: Alfie's letter to Jamie
+  body: 'Dear Jamie,
+
+
+    I am getting worried about your sickness.
+
+
+    My family
+    friend works at this hospital, and I got you a free slot at the hospital. Their
+    research methods are outstanding.
+
+
+    Please consider it. I am sending you
+    their contacts. '
   image: {fileID: 0}
+  backgroundSprite: {fileID: 3437150602573924616, guid: 10f126d0ca18eaa4ca47bc9695561ddd, type: 3}
   category: 0
   sortOrder: 30

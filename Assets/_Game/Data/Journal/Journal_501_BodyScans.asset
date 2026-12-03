@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: Journal_501_BodyScans
   m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.JournalEntry
   title: Body Scans
-  body: "Looks like these monitors are still on.\n\nThere are some spots around the
-    neck and underarms. \n\nMust be inflamed lymph nodes."
+  body: "Looks like these monitors are still on.\n\nThere are some spots around the neck and underarms. \n\nMust be inflamed\
+    \ lymph nodes."
   image: {fileID: 21300000, guid: 1670874edeea41f408afdfe2f510857e, type: 3}
-  backgroundSprite: {fileID: 21300000, guid: 92a3e6a5bc1b22b42b568675c7d52de6, type: 3}
+  backgroundSprite: {fileID: 21300000, guid: 7c2265659055141409c1cc09a5542848, type: 3}
   category: 0
   sortOrder: 30

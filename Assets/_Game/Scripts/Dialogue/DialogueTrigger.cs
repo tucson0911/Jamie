@@ -1,5 +1,6 @@
 using System.Collections;
 using UnityEngine;
+using UnityEngine.Events;
 
 namespace Jamie.Gameplay
 {
@@ -17,10 +18,27 @@ namespace Jamie.Gameplay
         [SerializeField] private HospitalPhase firstPhase = HospitalPhase.First;
         [SerializeField] private HospitalPhase lastPhase = HospitalPhase.Third;
 
+        [Header("After the final dialogue finishes")]
+        [SerializeField] private UnityEvent onFinished = new UnityEvent();
+        private DialogueSequence awaitingCompletion;
+
         private void Awake()
         {
             if (dialoguePlayer == null)
                 dialoguePlayer = FindFirstObjectByType<DialoguePlayer>();
+        }
+
+        private void OnEnable()
+        {
+            if (dialoguePlayer != null)
+                dialoguePlayer.SequenceCompleted += OnSequenceCompleted;
+        }
+
+        private void OnDisable()
+        {
+            if (dialoguePlayer != null)
+                dialoguePlayer.SequenceCompleted -= OnSequenceCompleted;
+            awaitingCompletion = null;
         }
 
         private IEnumerator Start()
@@ -38,19 +56,35 @@ namespace Jamie.Gameplay
 
         public void Play()
         {
-            if (!isActiveAndEnabled || dialoguePlayer == null)
+            if (!isActiveAndEnabled || dialoguePlayer == null || !IsPhaseAvailable())
                 return;
 
+            foreach (DialogueSequence sequence in sequences)
+                if (dialoguePlayer.TryPlay(sequence))
+                    awaitingCompletion = sequence;
+        }
+
+        private bool IsPhaseAvailable()
+        {
             if (firstPhase != HospitalPhase.First || lastPhase != HospitalPhase.Third)
             {
                 var phases = FindFirstObjectByType<PhaseController>();
                 if (phases == null || (int)phases.CurrentPhase < (int)firstPhase ||
                     (int)phases.CurrentPhase > (int)lastPhase)
-                    return;
+                    return false;
             }
 
-            foreach (DialogueSequence sequence in sequences)
-                dialoguePlayer.Play(sequence);
+            return true;
+        }
+
+        private void OnSequenceCompleted(DialogueSequence sequence)
+        {
+            if (sequence != awaitingCompletion)
+                return;
+
+            awaitingCompletion = null;
+            if (isActiveAndEnabled && IsPhaseAvailable())
+                onFinished.Invoke();
         }
 
         private void OnTriggerEnter2D(Collider2D other)

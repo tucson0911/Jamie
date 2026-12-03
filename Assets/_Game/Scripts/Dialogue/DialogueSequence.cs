@@ -23,11 +23,14 @@ namespace Jamie.Gameplay
         [SerializeField] private string dialogueId;
         [SerializeField] private bool playOncePerSession = true;
         [SerializeField] private DialoguePresentation presentation;
+        [SerializeField, Tooltip("Keep the player in place while an important story beat plays.")]
+        private bool pauseGameplay;
         [SerializeField] private DialogueLine[] lines = Array.Empty<DialogueLine>();
 
         public string Id => string.IsNullOrWhiteSpace(dialogueId) ? name : dialogueId;
         public bool PlayOncePerSession => playOncePerSession;
         public DialoguePresentation Presentation => presentation;
+        public bool PauseGameplay => pauseGameplay;
         public DialogueLine[] Lines => lines;
     }
 }

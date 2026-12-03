@@ -12,9 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6c0ce2298f403d6408d5592d0c40c43c, type: 3}
   m_Name: Journal_Computer
   m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.JournalEntry
-  title: Old Computer
-  body: "The laptop shows all the patient logs and the photographs from their patient
-    room cameras. \n\nYou see them slowly turn into monsters day by day."
-  image: {fileID: 0}
+  title: Computer Files
+  body: "Computer files show all the patient logs and the photographs from their
+    patient room cameras. \n\nYou see them slowly turn into monsters day by day."
+  image: {fileID: 21300000, guid: 555bb87cb9166b140bbd9d3981dbb11f, type: 3}
+  backgroundSprite: {fileID: 21300000, guid: ac3fee71eb61b844fa0fc9fb3a44c468, type: 3}
   category: 0
   sortOrder: 20

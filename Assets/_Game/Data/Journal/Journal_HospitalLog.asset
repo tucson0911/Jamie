@@ -12,10 +12,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6c0ce2298f403d6408d5592d0c40c43c, type: 3}
   m_Name: Journal_HospitalLog
   m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.JournalEntry
-  title: Jamie's hospital history
-  body: "Oh look, it's Jamie's log! \n\nThis isn't good at all. \n\nHis previous
-    records show that he visited several hospitals before this. Looks like this was
-    his last resort."
+  title: Jamie's Hospital History
+  body: 'Jamie Hill
+
+
+    Hospitals visited prior:
+
+    -Primary General Hospital
+
+    -Springfield Clinic
+
+    -Featherhall Clinic'
   image: {fileID: 0}
+  backgroundSprite: {fileID: 21300000, guid: bd478b74d33bc504d82b697182338543, type: 3}
   category: 0
   sortOrder: 20

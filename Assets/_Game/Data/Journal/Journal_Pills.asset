@@ -16,5 +16,6 @@ MonoBehaviour:
   body: "It must've fallen from the pill's rack. \n\nThe content on it is covered
     with a marker.\n\nOn the bottom says prescribed for patient #207 "
   image: {fileID: 0}
+  backgroundSprite: {fileID: 21300000, guid: 2495075885993224cb6bf368efd88585, type: 3}
   category: 0
   sortOrder: 20

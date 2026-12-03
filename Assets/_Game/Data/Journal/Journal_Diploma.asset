@@ -15,7 +15,7 @@ MonoBehaviour:
   title: Doctor's Certificate
   body: "I was never proud of doing this. I was forced by my dad. \n\nHe wanted me
     to be just like him."
-  image: {fileID: 0}
-  backgroundSprite: {fileID: 0}
+  image: {fileID: 21300000, guid: aaea5005f934f454a8a68d9af220e972, type: 3}
+  backgroundSprite: {fileID: 21300000, guid: 7c2265659055141409c1cc09a5542848, type: 3}
   category: 0
   sortOrder: 20

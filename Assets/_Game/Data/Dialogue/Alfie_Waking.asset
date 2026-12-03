@@ -17,5 +17,5 @@ MonoBehaviour:
   presentation: 0
   lines:
   - speaker: Alfie
-    text: "Where am I? What happened to me? Where\u2019s my friend Jamie?"
+    text: Where am I? Where is my friend Jamie?
     holdSeconds: 6.5
