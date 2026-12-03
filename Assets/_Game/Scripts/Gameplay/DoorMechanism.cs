@@ -1,3 +1,4 @@
+using FMODUnity;
 using UnityEngine;
 
 namespace Jamie.Gameplay
@@ -8,6 +9,8 @@ namespace Jamie.Gameplay
         [SerializeField] private Transform doorVisual;
         [SerializeField] private Collider2D blockingCollider;
         [SerializeField] private Transform openDoorVisual;
+        [SerializeField] private GameObject soundPlayer;
+        private StudioEventEmitter soundEmitter;
 
         public bool IsOpen { get; private set; }
 
@@ -25,6 +28,11 @@ namespace Jamie.Gameplay
             }
 
             SetOpen(false);
+        }
+
+        private void Start()
+        {
+            soundEmitter = soundPlayer.GetComponent<StudioEventEmitter>();
         }
 
         public void SetOpen(bool open)
