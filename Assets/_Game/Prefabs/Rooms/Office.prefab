@@ -3767,7 +3767,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0b884e95bf60f257ba8b624d98dd0bb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NoteItem
-  journalEntry: {fileID: 0}
+  journalEntry: {fileID: 11400000, guid: ebf2eb72a97888d49b1b2762863de8b5, type: 2}
   noteTitle: Plane Figurine
   noteBody: 'I remember getting this plane on my birthday last year.
 
@@ -3797,7 +3797,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.ReadableInteractable
   displayName: Plane Figurine
-  requireFlashlight: 0
+  requireFlashlight: 1
   collectAfterReading: 1
 --- !u!1 &8794547234568695635
 GameObject:

@@ -1216,7 +1216,7 @@ SpriteRenderer:
   m_SortingLayer: 2
   m_SortingOrder: 1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 5b18d6dd0e06ca042ac829bf06e15dde, type: 3}
+  m_Sprite: {fileID: -7837884908556923357, guid: 207a46e41c94c9347bbe67d64d3eeeb0, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -2001,6 +2001,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 100706712586460163, guid: 32e86db13b19b09028c8637d3dcc9f16, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1811180801904666715}
+    - targetCorrespondingSourceObject: {fileID: 100706712586460163, guid: 32e86db13b19b09028c8637d3dcc9f16, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5007255680746016250}
+    - targetCorrespondingSourceObject: {fileID: 100706712586460163, guid: 32e86db13b19b09028c8637d3dcc9f16, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 738269508768495802}
   m_SourcePrefab: {fileID: 100100000, guid: 32e86db13b19b09028c8637d3dcc9f16, type: 3}
 --- !u!1 &4207308103003850244 stripped
 GameObject:
@@ -2099,6 +2105,42 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.92, y: 1.12}
   m_EdgeRadius: 0
+--- !u!114 &5007255680746016250
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4207308103003850244}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b884e95bf60f257ba8b624d98dd0bb2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NoteItem
+  journalEntry: {fileID: 11400000, guid: 0fb8d7fe88feebe4a8258e8b96dad806, type: 2}
+  noteTitle: Computer
+  noteBody: Dusty computer with fingerprints on it.
+  noteImage: {fileID: 0}
+  noteImageWidth: 0
+  noteImageHeight: 0
+  onFinishedReading:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &738269508768495802
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4207308103003850244}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b550493208c25b438f4d551d1d339ad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.ReadableInteractable
+  displayName: Computer
+  requireFlashlight: 0
+  collectAfterReading: 0
 --- !u!4 &7634557587669907267 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5977950128870239556, guid: 32e86db13b19b09028c8637d3dcc9f16, type: 3}

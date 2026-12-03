@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.JournalEntry
   title: Experiment Photograph
   body: "Photographs of patients in the torture chair. \r\n\r\nThey don\u2019t look
-    like humans here either."
+    like humans here either. Their arms and legs look elongated."
   image: {fileID: 21300000, guid: aa20eb7b30f9cd74b93b0fb635e40d93, type: 3}
   backgroundSprite: {fileID: 571947020946495639, guid: 90d16026d83f4104d9364c50d3964ae6, type: 3}
   category: 0
