@@ -2,6 +2,7 @@ using UnityEngine;
 using System.Collections;
 using UnityEngine.InputSystem;
 using UnityEngine.Rendering.Universal;
+using FMODUnity;
 
 namespace Jamie
 {
@@ -16,6 +17,9 @@ namespace Jamie
         [SerializeField] private Light2D visionCone;
         [SerializeField] private Light2D flashlight;
         [SerializeField] private bool useLegacyFlashlightInput = true;
+        [SerializeField] private GameObject walkingSoundPlayer;
+        private StudioEventEmitter walkingSoundEmitter;
+
 
         private Rigidbody2D body;
         private Vector2 movement;
@@ -60,11 +64,16 @@ namespace Jamie
                 movement = Vector2.ClampMagnitude(movement, 1f);
                 sprinting = keyboard.leftShiftKey.isPressed || keyboard.rightShiftKey.isPressed;
 
+
                 if (useLegacyFlashlightInput &&
                     keyboard.fKey.wasPressedThisFrame &&
-                    visionCone != null)
+                    flashlight != null)
                 {
-                    visionCone.enabled = !flashlight.enabled;
+                    bool nextState = !flashlight.enabled;
+                    flashlight.enabled = nextState;
+
+                    if (visionCone != null)
+                        visionCone.enabled = nextState;
                 }
                 if (keyboard.rKey.wasPressedThisFrame)
                     ResetToSpawn();
@@ -88,26 +97,65 @@ namespace Jamie
             }
         }
 
-        private void OxygenDeath() {
+        private void UpdateWalkingAudio()
+        {
+            if (walkingSoundEmitter == null)
+                return;
+
+            bool isMoving = body.linearVelocity.sqrMagnitude > 0.01f;
+
+            if (isMoving && !walkingSoundEmitter.IsPlaying())
+            {
+                walkingSoundEmitter.Play();
+            }
+            else if (!isMoving && walkingSoundEmitter.IsPlaying())
+            {
+                walkingSoundEmitter.Stop();
+            }
+        }
+
+        private void OxygenDeath()
+        {
             Debug.Log("Player is very dead :(");
         }
 
-        private void Start() {
+        private void Start()
+        {
             oxygenMinutes = 0;
             oxygenSeconds = 10;
             Debug.unityLogger.logEnabled = true;
-            InvokeRepeating("DecrementOxygen", 1.0f, 1.0f);
+            if (walkingSoundPlayer != null)
+            {
+                walkingSoundEmitter = walkingSoundPlayer.GetComponent<StudioEventEmitter>();
+                if (walkingSoundEmitter != null)
+                {
+                    Debug.Log($"walkingSoundEmitter ready on: {walkingSoundEmitter.name}");
+                }
+                else
+                {
+                    Debug.Log("Unable to fetch walkingSoundEmitter");
+                }
+            }
+            else
+            {
+                Debug.Log("Couldnt find walkingSoundPlayer");
+            }
         }
 
-        private void DecrementOxygen() {
+        private void DecrementOxygen()
+        {
             Debug.Log(oxygenMinutes + ":" + oxygenSeconds); // Display timer to console
 
-            if (oxygenSeconds <= 0 && oxygenMinutes <= 0) {
+            if (oxygenSeconds <= 0 && oxygenMinutes <= 0)
+            {
                 OxygenDeath();
             }
-            if (oxygenSeconds > 0) {
+            if (oxygenSeconds > 0)
+            {
                 oxygenSeconds--;
-            } else {
+            }
+            else
+            {
                 oxygenMinutes--;
                 oxygenSeconds = 60 - 1; // Reset seconds counter to a minute with one deducted for consistant time
             }
@@ -116,6 +164,7 @@ namespace Jamie
         private void FixedUpdate()
         {
             body.linearVelocity = movement * (sprinting ? sprintSpeed : walkSpeed);
+            UpdateWalkingAudio();
         }
 
         private void OnDisable()

@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.Rendering.Universal;
 using Jamie.Gameplay;
+using FMODUnity;
 
 namespace Jamie
 {
@@ -13,6 +14,8 @@ namespace Jamie
         [SerializeField] private bool startWithFlashlight;
         [Header("Journal")]
         [SerializeField] private JournalEntry flashlightJournalEntry;
+        [SerializeField] private GameObject soundPlayer;
+        private StudioEventEmitter soundEmitter;
 
         public bool HasFlashlight { get; private set; }
         public bool IsPowerAvailable { get; private set; } = true;
@@ -51,6 +54,11 @@ namespace Jamie
             SetOn(HasFlashlight);
         }
 
+        private void Start()
+        {
+            soundEmitter = soundPlayer.GetComponent<StudioEventEmitter>();
+        } 
+
         private void Update()
         {
             if (Time.timeScale <= 0f ||
@@ -66,6 +74,11 @@ namespace Jamie
             if (keyboard != null &&
                 keyboard.fKey.wasPressedThisFrame)
             {
+                if (soundEmitter != null)
+                {
+                    soundEmitter.Play();
+                }
+               
                 SetOn(!IsOn);
             }
         }
