@@ -1,4 +1,6 @@
+using FMODUnity;
 using UnityEngine;
+using UnityEngine.AI;
 using UnityEngine.Events;
 
 namespace Jamie.Gameplay
@@ -14,7 +16,8 @@ namespace Jamie.Gameplay
 
         [SerializeField] private bool requireFlashlight;
         [SerializeField] private JournalEntry journalEntry;
-
+        [SerializeField] private GameObject soundPlayer;
+        private StudioEventEmitter soundEmitter;
         [Header("After Collection")]
         [SerializeField] private UnityEvent onCollected = new UnityEvent();
 
@@ -39,6 +42,14 @@ namespace Jamie.Gameplay
             }
 
             session.ItemCollected += OnItemCollected;
+        }
+
+        private void Start()
+        {
+            if (soundPlayer != null)
+            {
+                soundEmitter = soundPlayer.GetComponent<StudioEventEmitter>();
+            }
         }
 
         private void OnDisable()
@@ -73,7 +84,10 @@ namespace Jamie.Gameplay
                     "Add ItemInventory to the Player.", this);
                 return;
             }
-
+            if (soundEmitter != null)
+            {
+                soundEmitter.Play();
+            }
             inventory.Add(item);
             GameSession.GetOrCreate().AddJournalEntry(journalEntry);
             onCollected.Invoke();

@@ -18,7 +18,7 @@ namespace Jamie
         [SerializeField] private Light2D flashlight;
         [SerializeField] private bool useLegacyFlashlightInput = true;
         [SerializeField] private GameObject walkingSoundPlayer;
-        private StudioEventEmitter walkingSoundEmitter;
+        public StudioEventEmitter walkingSoundEmitter;
 
 
         private Rigidbody2D body;

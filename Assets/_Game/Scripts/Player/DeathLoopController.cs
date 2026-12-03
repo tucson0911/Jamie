@@ -118,12 +118,12 @@ namespace Jamie
             timeScaleBeforeDeath = Time.timeScale;
             Time.timeScale = 0f;
             fadeOverlay.blocksRaycasts = true;
-
             StartCoroutine(DeathSequence(sceneToLoad));
         }
 
         private IEnumerator DeathSequence(string sceneToLoad)
         {
+            player.walkingSoundEmitter.Stop();
             yield return FadeTo(1f, fadeOutSeconds);
             onBlackReached.Invoke();
 
