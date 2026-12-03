@@ -2,6 +2,7 @@ using UnityEngine;
 using System.Collections;
 using UnityEngine.InputSystem;
 using UnityEngine.Rendering.Universal;
+using FMODUnity;
 
 namespace Jamie
 {
@@ -16,6 +17,7 @@ namespace Jamie
         [SerializeField] private Light2D visionCone;
         [SerializeField] private Light2D flashlight;
         [SerializeField] private bool useLegacyFlashlightInput = true;
+        private StudioEventEmitter walkingSound;
 
         private Rigidbody2D body;
         private Vector2 movement;
@@ -60,6 +62,7 @@ namespace Jamie
                 movement = Vector2.ClampMagnitude(movement, 1f);
                 sprinting = keyboard.leftShiftKey.isPressed || keyboard.rightShiftKey.isPressed;
 
+
                 if (useLegacyFlashlightInput &&
                     keyboard.fKey.wasPressedThisFrame &&
                     visionCone != null)
@@ -88,26 +91,51 @@ namespace Jamie
             }
         }
 
-        private void OxygenDeath() {
+        private void UpdateWalkingAudio()
+        {
+            if (walkingSound == null)
+                return;
+
+            bool isMoving = body.linearVelocity.sqrMagnitude > 0.01f;
+
+            if (isMoving && !walkingSound.IsPlaying())
+            {
+                walkingSound.Play();
+            }
+            else if (!isMoving && walkingSound.IsPlaying())
+            {
+                walkingSound.Stop();
+            }
+        }
+
+        private void OxygenDeath()
+        {
             Debug.Log("Player is very dead :(");
         }
 
-        private void Start() {
+        private void Start()
+        {
             oxygenMinutes = 0;
             oxygenSeconds = 10;
             Debug.unityLogger.logEnabled = true;
+            walkingSound = GetComponent<StudioEventEmitter>();
             InvokeRepeating("DecrementOxygen", 1.0f, 1.0f);
         }
 
-        private void DecrementOxygen() {
+        private void DecrementOxygen()
+        {
             Debug.Log(oxygenMinutes + ":" + oxygenSeconds); // Display timer to console
 
-            if (oxygenSeconds <= 0 && oxygenMinutes <= 0) {
+            if (oxygenSeconds <= 0 && oxygenMinutes <= 0)
+            {
                 OxygenDeath();
             }
-            if (oxygenSeconds > 0) {
+            if (oxygenSeconds > 0)
+            {
                 oxygenSeconds--;
-            } else {
+            }
+            else
+            {
                 oxygenMinutes--;
                 oxygenSeconds = 60 - 1; // Reset seconds counter to a minute with one deducted for consistant time
             }
@@ -116,6 +144,7 @@ namespace Jamie
         private void FixedUpdate()
         {
             body.linearVelocity = movement * (sprinting ? sprintSpeed : walkSpeed);
+            UpdateWalkingAudio();
         }
 
         private void OnDisable()
