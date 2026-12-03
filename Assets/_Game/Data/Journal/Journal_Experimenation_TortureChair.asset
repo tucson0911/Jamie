@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: Journal_Experimenation_TortureChair
   m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.JournalEntry
   title: Torture Chair
-  body: This chair is like something I have never seen before. It has cuffs? Were
-    the patients strapped here? This is very twisted...
+  body: This chair is like something I have never seen before. It has cuffs? Were the patients strapped here? This is very
+    twisted...
   image: {fileID: 0}
-  backgroundSprite: {fileID: 0}
+  backgroundSprite: {fileID: -4865216036549045232, guid: f49b5ddf669953d43ad57df5847ba25a, type: 3}
   category: 0
   sortOrder: 30

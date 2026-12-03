@@ -12,8 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6c0ce2298f403d6408d5592d0c40c43c, type: 3}
   m_Name: Journal_503_BloodyBed
   m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.JournalEntry
-  title: "Bloody Bed"
-  body: "It smells odd, and there are flies all over it. \r\n\r\nCould it be that one of the patients bled here to death?\r\n\r\nWhat could they possibly put in these syringes?"
-  image: {fileID: 0}
+  title: Bloody Bed
+  body: "It smells odd, and there are flies all over it. \r\n\r\nCould it be that
+    one of the patients bled here to death?\r\n\r\nWhat could they possibly put in
+    these syringes?"
+  image: {fileID: 21300000, guid: 2683810eba9db4f4dbdbd90abfcd8cc2, type: 3}
+  backgroundSprite: {fileID: -1254984473459698861, guid: bdb37421aace2414082fe7a8bcc1c117, type: 3}
   category: 0
   sortOrder: 30

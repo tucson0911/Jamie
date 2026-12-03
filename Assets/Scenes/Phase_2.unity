@@ -24994,17 +24994,31 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset:
+    x: 0
+    y: 0
   m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1}
-    newSize: {x: 1, y: 1}
+    border:
+      x: 0
+      y: 0
+      z: 0
+      w: 0
+    pivot:
+      x: 0.5
+      y: 0.5
+    oldSize:
+      x: 1.5625
+      y: 1.5625
+    newSize:
+      x: 1
+      y: 1
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size:
+    x: 1
+    y: 1
   m_EdgeRadius: 0
 --- !u!61 &489100313
 BoxCollider2D:
@@ -44328,184 +44342,6 @@ Mesh:
       offset: 0
       format: 0
       dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    m_DataSize: 0
-    _typelessdata: 
-  m_CompressedMesh:
-    m_Vertices:
-      m_NumItems: 0
-      m_Range: 0
-      m_Start: 0
-      m_Data: 
-      m_BitSize: 0
-    m_UV:
-      m_NumItems: 0
-      m_Range: 0
-      m_Start: 0
-      m_Data: 
-      m_BitSize: 0
-    m_Normals:
-      m_NumItems: 0
-      m_Range: 0
-      m_Start: 0
-      m_Data: 
-      m_BitSize: 0
-    m_Tangents:
-      m_NumItems: 0
-      m_Range: 0
-      m_Start: 0
-      m_Data: 
-      m_BitSize: 0
-    m_Weights:
-      m_NumItems: 0
-      m_Data: 
-      m_BitSize: 0
-    m_NormalSigns:
-      m_NumItems: 0
-      m_Data: 
-      m_BitSize: 0
-    m_TangentSigns:
-      m_NumItems: 0
-      m_Data: 
-      m_BitSize: 0
-    m_FloatColors:
-      m_NumItems: 0
-      m_Range: 0
-      m_Start: 0
-      m_Data: 
-      m_BitSize: 0
-    m_BoneIndices:
-      m_NumItems: 0
-      m_Data: 
-      m_BitSize: 0
-    m_Triangles:
-      m_NumItems: 0
-      m_Data: 
-      m_BitSize: 0
-    m_UVInfo: 0
-  m_LocalAABB:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
-  m_MeshUsageFlags: 0
-  m_CookingOptions: 30
-  m_BakedConvexCollisionMesh: 
-  m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 1
-  'm_MeshMetrics[1]': 1
-  m_MeshOptimizationFlags: 1
-  m_StreamData:
-    serializedVersion: 2
-    offset: 0
-    size: 0
-    path: 
-  m_MeshLodInfo:
-    serializedVersion: 2
-    m_LodSelectionCurve:
-      serializedVersion: 1
-      m_LodSlope: 0
-      m_LodBias: 0
-    m_NumLevels: 1
-    m_SubMeshes:
-    - serializedVersion: 2
-      m_Levels:
-      - serializedVersion: 1
-        m_IndexStart: 0
-        m_IndexCount: 0
---- !u!43 &897444513
-Mesh:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: 
-  serializedVersion: 12
-  m_SubMeshes:
-  - serializedVersion: 2
-    firstByte: 0
-    indexCount: 0
-    topology: 0
-    baseVertex: 0
-    firstVertex: 0
-    vertexCount: 0
-    localAABB:
-      m_Center: {x: 0, y: 0, z: 0}
-      m_Extent: {x: 0, y: 0, z: 0}
-  m_Shapes:
-    vertices: []
-    shapes: []
-    channels: []
-    fullWeights: []
-  m_BindPose: []
-  m_BoneNameHashes: 
-  m_RootBoneNameHash: 0
-  m_BonesAABB: []
-  m_VariableBoneCountWeights:
-    m_Data: 
-  m_MeshCompression: 0
-  m_IsReadable: 1
-  m_KeepVertices: 0
-  m_KeepIndices: 0
-  m_IndexFormat: 1
-  m_IndexBuffer: 
-  m_VertexData:
-    serializedVersion: 3
-    m_VertexCount: 0
-    m_Channels:
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 3
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 12
-      format: 0
-      dimension: 4
     - stream: 0
       offset: 0
       format: 0
@@ -95340,20 +95176,20 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 796042738105329302, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
+      propertyPath: m_Materials.Array.data[0]
+      value:
       objectReference: {fileID: 2100000, guid: 967dd81008e4c7e4e9dcadf21fc8056f, type: 2}
     - target: {fileID: 912529717838298666, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
+      propertyPath: m_Materials.Array.data[0]
+      value:
       objectReference: {fileID: 2100000, guid: 967dd81008e4c7e4e9dcadf21fc8056f, type: 2}
     - target: {fileID: 1025987062009945661, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
+      propertyPath: m_Materials.Array.data[0]
+      value:
       objectReference: {fileID: 2100000, guid: 967dd81008e4c7e4e9dcadf21fc8056f, type: 2}
     - target: {fileID: 1494969581330660253, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_ShadowMesh.m_Mesh
-      value: 
+      value:
       objectReference: {fileID: 2128312922}
     - target: {fileID: 1494969581330660253, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_ShadowMesh.m_LocalBounds.m_Center.y
@@ -95381,7 +95217,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1892413407413015227, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_ShadowMesh.m_Mesh
-      value: 
+      value:
       objectReference: {fileID: 545943508}
     - target: {fileID: 1892413407413015227, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_ShadowMesh.m_TrimEdge
@@ -95393,27 +95229,31 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1892413407413015227, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_ShadowShape2DComponent
-      value: 
+      value:
       objectReference: {fileID: 255826753}
     - target: {fileID: 1892413407413015227, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_PreviousShadowShape2DSource
-      value: 
+      value:
       objectReference: {fileID: 255826753}
     - target: {fileID: 1892413407413015227, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
-      propertyPath: 'managedReferences[3680980575934480506]'
+      propertyPath: managedReferences[3680980575934480506]
       value: Unity.RenderPipelines.Universal.2D.Runtime UnityEngine.Rendering.Universal.ShadowShape2DProvider_Collider2D
       objectReference: {fileID: 0}
     - target: {fileID: 1892413407413015227, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
-      propertyPath: 'managedReferences[3680980575934480591]'
+      propertyPath: managedReferences[3680980575934480591]
       value: Unity.RenderPipelines.Universal.2D.Runtime UnityEngine.Rendering.Universal.ShadowShape2DProvider_Collider2D
       objectReference: {fileID: 0}
     - target: {fileID: 1944525106275720646, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 3072635529020706713, guid: 3ae61dfec49e3fe408f4d5d3146c8315, type: 3}
+    - target: {fileID: 1944525106275720646, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value:
       objectReference: {fileID: 2100000, guid: 967dd81008e4c7e4e9dcadf21fc8056f, type: 2}
     - target: {fileID: 1945209594416435973, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_ShadowMesh.m_Mesh
-      value: 
+      value:
       objectReference: {fileID: 1748615305}
     - target: {fileID: 1965774660618592182, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: requireFlashlight
@@ -95433,7 +95273,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2031924874876329503, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_ShadowMesh.m_Mesh
-      value: 
+      value:
       objectReference: {fileID: 472496271}
     - target: {fileID: 2031924874876329503, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_ShadowMesh.m_TrimEdge
@@ -95445,47 +95285,63 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2031924874876329503, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_ShadowShape2DComponent
-      value: 
+      value:
       objectReference: {fileID: 593922163}
     - target: {fileID: 2031924874876329503, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_PreviousShadowShape2DSource
-      value: 
+      value:
       objectReference: {fileID: 593922163}
     - target: {fileID: 2031924874876329503, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
-      propertyPath: 'managedReferences[3680980575934480508]'
+      propertyPath: managedReferences[3680980575934480508]
       value: Unity.RenderPipelines.Universal.2D.Runtime UnityEngine.Rendering.Universal.ShadowShape2DProvider_Collider2D
       objectReference: {fileID: 0}
     - target: {fileID: 2031924874876329503, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
-      propertyPath: 'managedReferences[3680980575934480593]'
+      propertyPath: managedReferences[3680980575934480593]
       value: Unity.RenderPipelines.Universal.2D.Runtime UnityEngine.Rendering.Universal.ShadowShape2DProvider_Collider2D
       objectReference: {fileID: 0}
     - target: {fileID: 2275210671660094554, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2275210671660094554, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_ShadowMesh.m_Mesh
-      value: 
-      objectReference: {fileID: 897444513}
+      value:
+      objectReference: {fileID: 1414237474}
+    - target: {fileID: 2275210671660094554, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
+      propertyPath: m_ShadowMesh.m_LocalBounds.m_Center.y
+      value: 0.010185242
+      objectReference: {fileID: 0}
+    - target: {fileID: 2275210671660094554, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
+      propertyPath: m_ShadowMesh.m_LocalBounds.m_Extent.x
+      value: 0.55094147
+      objectReference: {fileID: 0}
+    - target: {fileID: 2275210671660094554, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
+      propertyPath: m_ShadowMesh.m_LocalBounds.m_Extent.y
+      value: 0.5538254
+      objectReference: {fileID: 0}
     - target: {fileID: 2438609946033897637, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3382705454615440949, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
+      propertyPath: m_Materials.Array.data[0]
+      value:
       objectReference: {fileID: 2100000, guid: 967dd81008e4c7e4e9dcadf21fc8056f, type: 2}
     - target: {fileID: 4516744884933503572, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
+      propertyPath: m_Materials.Array.data[0]
+      value:
       objectReference: {fileID: 2100000, guid: 967dd81008e4c7e4e9dcadf21fc8056f, type: 2}
     - target: {fileID: 4611574746321330143, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
+      propertyPath: m_Materials.Array.data[0]
+      value:
       objectReference: {fileID: 2100000, guid: 967dd81008e4c7e4e9dcadf21fc8056f, type: 2}
     - target: {fileID: 4712233838752353477, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
+      propertyPath: m_Materials.Array.data[0]
+      value:
       objectReference: {fileID: 2100000, guid: 967dd81008e4c7e4e9dcadf21fc8056f, type: 2}
     - target: {fileID: 4717844166858031146, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
+      propertyPath: m_Materials.Array.data[0]
+      value:
       objectReference: {fileID: 2100000, guid: 967dd81008e4c7e4e9dcadf21fc8056f, type: 2}
     - target: {fileID: 4887573107141188118, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_Enabled
@@ -95501,7 +95357,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4887573107141188118, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_ShadowMesh.m_Mesh
-      value: 
+      value:
       objectReference: {fileID: 1826358649}
     - target: {fileID: 4887573107141188118, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_ShadowMesh.m_TrimEdge
@@ -95513,18 +95369,18 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4887573107141188118, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_ShadowShape2DComponent
-      value: 
+      value:
       objectReference: {fileID: 1377043421}
     - target: {fileID: 4887573107141188118, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_PreviousShadowShape2DSource
-      value: 
+      value:
       objectReference: {fileID: 1377043421}
     - target: {fileID: 4887573107141188118, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
-      propertyPath: 'managedReferences[3680980575934480505]'
+      propertyPath: managedReferences[3680980575934480505]
       value: Unity.RenderPipelines.Universal.2D.Runtime UnityEngine.Rendering.Universal.ShadowShape2DProvider_Collider2D
       objectReference: {fileID: 0}
     - target: {fileID: 4887573107141188118, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
-      propertyPath: 'managedReferences[3680980575934480590]'
+      propertyPath: managedReferences[3680980575934480590]
       value: Unity.RenderPipelines.Universal.2D.Runtime UnityEngine.Rendering.Universal.ShadowShape2DProvider_Collider2D
       objectReference: {fileID: 0}
     - target: {fileID: 5329277191318467410, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
@@ -95536,8 +95392,8 @@ PrefabInstance:
       value: 1.585625
       objectReference: {fileID: 0}
     - target: {fileID: 6066561899815823938, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
+      propertyPath: m_Materials.Array.data[0]
+      value:
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     - target: {fileID: 6310135884900310121, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_Enabled
@@ -95553,7 +95409,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6310135884900310121, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_ShadowMesh.m_Mesh
-      value: 
+      value:
       objectReference: {fileID: 1614856974}
     - target: {fileID: 6310135884900310121, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_ShadowMesh.m_TrimEdge
@@ -95565,18 +95421,18 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6310135884900310121, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_ShadowShape2DComponent
-      value: 
+      value:
       objectReference: {fileID: 746185081}
     - target: {fileID: 6310135884900310121, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_PreviousShadowShape2DSource
-      value: 
+      value:
       objectReference: {fileID: 746185081}
     - target: {fileID: 6310135884900310121, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
-      propertyPath: 'managedReferences[3680980575934480507]'
+      propertyPath: managedReferences[3680980575934480507]
       value: Unity.RenderPipelines.Universal.2D.Runtime UnityEngine.Rendering.Universal.ShadowShape2DProvider_Collider2D
       objectReference: {fileID: 0}
     - target: {fileID: 6310135884900310121, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
-      propertyPath: 'managedReferences[3680980575934480592]'
+      propertyPath: managedReferences[3680980575934480592]
       value: Unity.RenderPipelines.Universal.2D.Runtime UnityEngine.Rendering.Universal.ShadowShape2DProvider_Collider2D
       objectReference: {fileID: 0}
     - target: {fileID: 6378866275313042624, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
@@ -95593,7 +95449,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6378866275313042624, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_ShadowMesh.m_Mesh
-      value: 
+      value:
       objectReference: {fileID: 1556861321}
     - target: {fileID: 6378866275313042624, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_ShadowMesh.m_TrimEdge
@@ -95605,23 +95461,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6378866275313042624, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_ShadowShape2DComponent
-      value: 
+      value:
       objectReference: {fileID: 1414736498}
     - target: {fileID: 6378866275313042624, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_PreviousShadowShape2DSource
-      value: 
+      value:
       objectReference: {fileID: 1414736498}
     - target: {fileID: 6378866275313042624, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
-      propertyPath: 'managedReferences[3680980575934480504]'
+      propertyPath: managedReferences[3680980575934480504]
       value: Unity.RenderPipelines.Universal.2D.Runtime UnityEngine.Rendering.Universal.ShadowShape2DProvider_Collider2D
       objectReference: {fileID: 0}
     - target: {fileID: 6378866275313042624, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
-      propertyPath: 'managedReferences[3680980575934480589]'
+      propertyPath: managedReferences[3680980575934480589]
       value: Unity.RenderPipelines.Universal.2D.Runtime UnityEngine.Rendering.Universal.ShadowShape2DProvider_Collider2D
       objectReference: {fileID: 0}
     - target: {fileID: 6721994482463483677, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
+      propertyPath: m_Materials.Array.data[0]
+      value:
       objectReference: {fileID: 2100000, guid: 967dd81008e4c7e4e9dcadf21fc8056f, type: 2}
     - target: {fileID: 6876275595899978467, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_Name
@@ -95635,9 +95491,17 @@ PrefabInstance:
       propertyPath: m_Size.y
       value: 1.155625
       objectReference: {fileID: 0}
+    - target: {fileID: 7036157154344285070, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.x
+      value: 0.82
+      objectReference: {fileID: 0}
+    - target: {fileID: 7036157154344285070, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.y
+      value: 1.06
+      objectReference: {fileID: 0}
     - target: {fileID: 7459159134966347792, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
+      propertyPath: m_Materials.Array.data[0]
+      value:
       objectReference: {fileID: 2100000, guid: 967dd81008e4c7e4e9dcadf21fc8056f, type: 2}
     - target: {fileID: 7604948860491593049, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_Size.x
@@ -95648,20 +95512,20 @@ PrefabInstance:
       value: 1.854375
       objectReference: {fileID: 0}
     - target: {fileID: 7607960173044007514, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
+      propertyPath: m_Materials.Array.data[0]
+      value:
       objectReference: {fileID: 2100000, guid: 967dd81008e4c7e4e9dcadf21fc8056f, type: 2}
     - target: {fileID: 7655972758636183547, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
+      propertyPath: m_Materials.Array.data[0]
+      value:
       objectReference: {fileID: 2100000, guid: 967dd81008e4c7e4e9dcadf21fc8056f, type: 2}
     - target: {fileID: 8086033589952116575, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
+      propertyPath: m_Materials.Array.data[0]
+      value:
       objectReference: {fileID: 2100000, guid: 967dd81008e4c7e4e9dcadf21fc8056f, type: 2}
     - target: {fileID: 8306693399686820935, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
+      propertyPath: m_Materials.Array.data[0]
+      value:
       objectReference: {fileID: 2100000, guid: 967dd81008e4c7e4e9dcadf21fc8056f, type: 2}
     - target: {fileID: 8326739255279334431, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_LocalPosition.x
@@ -95685,15 +95549,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8518320170296033266, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8518320170296033266, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8518320170296033266, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8518320170296033266, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -95730,6 +95594,12 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 262332514}
     m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2127078945723591389, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 107816173}
+    - targetCorrespondingSourceObject: {fileID: 2127078945723591389, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 107816172}
     - targetCorrespondingSourceObject: {fileID: 4101009760949569067, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1895997977}
@@ -107246,6 +107116,47 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 1333912781827463759, guid: 60bb8d6ab8f4d52489de23d251fe5a91, type: 3}
   m_PrefabInstance: {fileID: 2117300000}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &107816170 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2127078945723591389, guid: e06e62adcf5a146c3be8cb03826162ff, type: 3}
+  m_PrefabInstance: {fileID: 1895997975}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &107816172
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 107816170}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b550493208c25b438f4d551d1d339ad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.ReadableInteractable
+  displayName: Woman's Jacket on the chair
+  requireFlashlight: 0
+  collectAfterReading: 1
+--- !u!114 &107816173
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 107816170}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b884e95bf60f257ba8b624d98dd0bb2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NoteItem
+  journalEntry: {fileID: 11400000, guid: 872613b1d09fb94aa4e42fc71f8238f9, type: 2}
+  noteTitle: A Dusty Note
+  noteBody: 
+  noteImage: {fileID: 0}
+  noteImageWidth: 0
+  noteImageHeight: 0
+  onFinishedReading:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

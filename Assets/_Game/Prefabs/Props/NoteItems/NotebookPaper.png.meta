@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 954e5231d17580641b80016b4821eb29
+guid: ac3fee71eb61b844fa0fc9fb3a44c468
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -3816394154985075754
-    second: Jamieand AlfieHiking_0
+      213: 6156783520016479179
+    second: NotebookPaper_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Jamieand AlfieHiking_0
+      name: NotebookPaper_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 387
-        height: 516
+        x: 2
+        y: 13
+        width: 451
+        height: 618
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6dbcc357cb1790bc0800000000000000
-      internalID: -3816394154985075754
+      spriteID: bc3bf8dcdf9417550800000000000000
+      internalID: 6156783520016479179
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Jamieand AlfieHiking_0: -3816394154985075754
+      NotebookPaper_0: 6156783520016479179
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

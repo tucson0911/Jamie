@@ -12,8 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6c0ce2298f403d6408d5592d0c40c43c, type: 3}
   m_Name: Journal_501_WomansJacket
   m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.JournalEntry
-  title: "Woman's Jacket"
-  body: "It smells so nice.\n\nJamie's Elle used to have a similiar one. "
+  title: Woman's Jacket
+  body: 'The prefume on it smells like roses.
+
+
+    Jamie''s Elle used to have a
+    similiar one. '
   image: {fileID: 0}
+  backgroundSprite: {fileID: -8603491682809738437, guid: dfc1be9c44b1b44498f3dc064bc66b58, type: 3}
   category: 0
   sortOrder: 30

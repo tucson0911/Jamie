@@ -12,13 +12,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6c0ce2298f403d6408d5592d0c40c43c, type: 3}
   m_Name: Journal_Files
   m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.JournalEntry
-  title: Patient's Files
-  body: "Jamie Hill\nAged 32\nDiagnose: Lymphoma\nStage 3\n\nDays spent in St Mary
-    Hospital: 72\n\nNumber of Experiments executed: 5\n\nSuccessful treatments: 0\n\nCurrent
-    State: Heavy breathing, difficulty walking, appearance significantly altered,
-    having hallucinations due to the heavy medication, appetite increased \n\nNext
-    Test: Hemostatil Dosage (50 ml) "
+  title: Sealed File
+  body: 'Jamie Hill
+
+    Aged 32
+
+    Diagnose: Lymphoma
+
+    Days spent in St Mary Hospital: 72
+
+    Number of Experiments executed: 5
+
+    Successful treatments: 0
+
+
+    Current State: Heavy breathing, difficulty walking, having hallucinations due to the heavy medication, altered appearance.'
   image: {fileID: 0}
-  backgroundSprite: {fileID: 0}
+  backgroundSprite: {fileID: 21300000, guid: bd478b74d33bc504d82b697182338543, type: 3}
   category: 0
   sortOrder: 20

@@ -13,8 +13,12 @@ MonoBehaviour:
   m_Name: Journal_Plea
   m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.JournalEntry
   title: Plea for Shut Down
-  body: Looks like paper from Health Control Embassy. Seems that they wanted to shut
-    this place down because of the "unorthodox experiments" this hospital practised.
-  image: {fileID: 0}
+  body: 'Dear Dr Clark,
+
+
+    I regret to inform you that our Health Control decided
+    to shut down your hospital. Your practices are unorthodox and deemed unethical. '
+  image: {fileID: 21300000, guid: e2fc5b426994ffe4fb39c85591639509, type: 3}
+  backgroundSprite: {fileID: 21300000, guid: d81f11a920ffbb13bb299ff0cbec18c8, type: 3}
   category: 0
   sortOrder: 20

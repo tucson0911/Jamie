@@ -17,6 +17,7 @@ MonoBehaviour:
 
 
     You pick it up and take a sip.'
-  image: {fileID: 0}
+  image: {fileID: 21300000, guid: 887002095543f454484efeed4bfeeb56, type: 3}
+  backgroundSprite: {fileID: 0}
   category: 0
   sortOrder: 20

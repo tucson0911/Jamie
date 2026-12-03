@@ -104,9 +104,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0b884e95bf60f257ba8b624d98dd0bb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NoteItem
-  journalEntry: {fileID: 0}
+  journalEntry: {fileID: 11400000, guid: eb28078345f6ee74fa650026c6b66dfc, type: 2}
   noteTitle: Doctor's Certificate
-  noteBody: "I was never proud of doing this. I was forced by my dad. \n\nHe wanted
+  noteBody: "I never wanted to be a doctor. I was forced by my dad. \n\nHe wanted
     me to be just like him."
   noteImage: {fileID: 0}
   noteImageWidth: 0
@@ -1899,14 +1899,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0b884e95bf60f257ba8b624d98dd0bb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NoteItem
-  journalEntry: {fileID: 0}
-  noteTitle: Patient's Files
-  noteBody: "You open the sealed file and read the patient's name. \n\nJamie Hill\nAged
-    32\nDiagnose: Lymphoma\nStage 3\n\nDays spent in St Mary Hospital: 72\n\nNumber
-    of Experiments executed: 5\n\nSuccessful treatments: 0\n\nCurrent State: Heavy
-    breathing, difficulty walking, appearance significantly altered, having hallucinations
-    due to the heavy medication, appetite increased \n\nNext Test: Hemostatil Dosage
-    (50 ml) "
+  journalEntry: {fileID: 11400000, guid: 4f887308b3fed9142812ae9e3c7ce886, type: 2}
+  noteTitle: Sealed File
+  noteBody: "Jamie Hill\nAged 32\nDiagnose: Lymphoma\nStage 3\nDays spent in St Mary
+    Hospital: 72\nNumber of Experiments executed: 5\nSuccessful treatments: 0\n\nCurrent
+    State: Heavy breathing, difficulty walking, appearance significantly altered,
+    having hallucinations due to the heavy medication, appetite increased \n\nNext
+    Test: Hemostatil Dosage (50 ml) "
   noteImage: {fileID: 0}
   noteImageWidth: 0
   noteImageHeight: 0
@@ -2530,8 +2529,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0b884e95bf60f257ba8b624d98dd0bb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NoteItem
-  journalEntry: {fileID: 0}
-  noteTitle: Family Portrait
+  journalEntry: {fileID: 11400000, guid: 5bbdb993b23a2364288dca046921a8fa, type: 2}
+  noteTitle: Family Photo
   noteBody: 'I remember the person in this photograph. That''s my dad in his doctor''s
     suit. Taking this photograph was one of the rare moments he would spend with
     me. '
@@ -3674,6 +3673,8 @@ GameObject:
   - component: {fileID: 3462710041843021385}
   - component: {fileID: 2224012913397928033}
   - component: {fileID: 5535838444900918658}
+  - component: {fileID: 8898025727536095049}
+  - component: {fileID: 2942611266883076969}
   m_Layer: 0
   m_Name: Plane
   m_TagString: Untagged
@@ -3767,17 +3768,38 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0b884e95bf60f257ba8b624d98dd0bb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NoteItem
-  journalEntry: {fileID: 0}
-  noteTitle: Plane
-  noteBody: "I remember getting this plane on my birthday last year.\n\nJamie bought
-    it for me as he knew I always wanted to be a pilot. \n\nI never wanted to be
-    a part of this. "
+  journalEntry: {fileID: 11400000, guid: 3be9be88ab5cd6a43bc74945a0a794ee, type: 2}
+  noteTitle: Plane Figurine
+  noteBody: 'I remember getting this plane on my birthday last year.
+
+
+    Jamie
+    knew I always wanted to be a pilot. He never knew I was behind all of this.
+
+
+    I
+    never wanted to be a part of this. '
   noteImage: {fileID: 0}
   noteImageWidth: 0
   noteImageHeight: 0
   onFinishedReading:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &8898025727536095049
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8635581366435311154}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b550493208c25b438f4d551d1d339ad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.ReadableInteractable
+  displayName: Plane Figurine
+  requireFlashlight: 0
+  collectAfterReading: 1
 --- !u!1 &8794547234568695635
 GameObject:
   m_ObjectHideFlags: 0
@@ -3802,19 +3824,9 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8794547234568695635}
   serializedVersion: 2
-  m_LocalRotation:
-    x: 0
-    y: 0
-    z: 0
-    w: 1
-  m_LocalPosition:
-    x: 0
-    y: 0
-    z: 0
-  m_LocalScale:
-    x: 1
-    y: 1
-    z: 1
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1592391422919207282}
@@ -3832,10 +3844,7 @@ Transform:
   - {fileID: 3423670969037081907}
   - {fileID: 8603702899154634133}
   m_Father: {fileID: 732338507503558145}
-  m_LocalEulerAnglesHint:
-    x: 0
-    y: 0
-    z: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1684644571912765945
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4505,3 +4514,49 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8671166733657435497, guid: 087cf216280335fa0b3a10e13718858f, type: 3}
   m_PrefabInstance: {fileID: 7920992303109487944}
   m_PrefabAsset: {fileID: 0}
+--- !u!61 &2942611266883076969
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8635581366435311154}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1.5625, y: 1.5625}
+    newSize: {x: 1.5625, y: 1.5625}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1.5625, y: 1.5625}
+  m_EdgeRadius: 0
