@@ -17,7 +17,9 @@ namespace Jamie
         [SerializeField] private Light2D visionCone;
         [SerializeField] private Light2D flashlight;
         [SerializeField] private bool useLegacyFlashlightInput = true;
-        private StudioEventEmitter walkingSound;
+        [SerializeField] private GameObject walkingSoundPlayer;
+        private StudioEventEmitter walkingSoundEmitter;
+
 
         private Rigidbody2D body;
         private Vector2 movement;
@@ -65,9 +67,13 @@ namespace Jamie
 
                 if (useLegacyFlashlightInput &&
                     keyboard.fKey.wasPressedThisFrame &&
-                    visionCone != null)
+                    flashlight != null)
                 {
-                    visionCone.enabled = !flashlight.enabled;
+                    bool nextState = !flashlight.enabled;
+                    flashlight.enabled = nextState;
+
+                    if (visionCone != null)
+                        visionCone.enabled = nextState;
                 }
                 if (keyboard.rKey.wasPressedThisFrame)
                     ResetToSpawn();
@@ -93,18 +99,18 @@ namespace Jamie
 
         private void UpdateWalkingAudio()
         {
-            if (walkingSound == null)
+            if (walkingSoundEmitter == null)
                 return;
 
             bool isMoving = body.linearVelocity.sqrMagnitude > 0.01f;
 
-            if (isMoving && !walkingSound.IsPlaying())
+            if (isMoving && !walkingSoundEmitter.IsPlaying())
             {
-                walkingSound.Play();
+                walkingSoundEmitter.Play();
             }
-            else if (!isMoving && walkingSound.IsPlaying())
+            else if (!isMoving && walkingSoundEmitter.IsPlaying())
             {
-                walkingSound.Stop();
+                walkingSoundEmitter.Stop();
             }
         }
 
@@ -118,8 +124,22 @@ namespace Jamie
             oxygenMinutes = 0;
             oxygenSeconds = 10;
             Debug.unityLogger.logEnabled = true;
-            walkingSound = GetComponent<StudioEventEmitter>();
-            InvokeRepeating("DecrementOxygen", 1.0f, 1.0f);
+            if (walkingSoundPlayer != null)
+            {
+                walkingSoundEmitter = walkingSoundPlayer.GetComponent<StudioEventEmitter>();
+                if (walkingSoundEmitter != null)
+                {
+                    Debug.Log($"walkingSoundEmitter ready on: {walkingSoundEmitter.name}");
+                }
+                else
+                {
+                    Debug.Log("Unable to fetch walkingSoundEmitter");
+                }
+            }
+            else
+            {
+                Debug.Log("Couldnt find walkingSoundPlayer");
+            }
         }
 
         private void DecrementOxygen()
