@@ -513,18 +513,6 @@ PrefabInstance:
       propertyPath: m_TextStyleHashCode
       value: -1183493901
       objectReference: {fileID: 0}
-    - target: {fileID: 388087960259326099, guid: f3504a6dbbc9ed04685c5501d46639d2, type: 3}
-      propertyPath: m_fontSize
-      value: 199.7
-      objectReference: {fileID: 0}
-    - target: {fileID: 388087960259326099, guid: f3504a6dbbc9ed04685c5501d46639d2, type: 3}
-      propertyPath: m_fontColor32.rgba
-      value: 4286164623
-      objectReference: {fileID: 0}
-    - target: {fileID: 388087960259326099, guid: f3504a6dbbc9ed04685c5501d46639d2, type: 3}
-      propertyPath: m_TextStyleHashCode
-      value: -1183493901
-      objectReference: {fileID: 0}
     - target: {fileID: 1894345212813880181, guid: f3504a6dbbc9ed04685c5501d46639d2, type: 3}
       propertyPath: m_Name
       value: TitleScreenUI
@@ -615,7 +603,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3971963917699272753, guid: f3504a6dbbc9ed04685c5501d46639d2, type: 3}
       propertyPath: musicPlayer
-      value: 
+      value:
       objectReference: {fileID: 1400454848}
     - target: {fileID: 4363991983088138098, guid: f3504a6dbbc9ed04685c5501d46639d2, type: 3}
       propertyPath: m_AdditionalShaderChannelsFlag
