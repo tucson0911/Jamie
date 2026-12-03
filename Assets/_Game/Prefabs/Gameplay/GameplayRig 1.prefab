@@ -196,7 +196,7 @@ MonoBehaviour:
       Data2: 1307738225
       Data3: 171944091
       Data4: 1644190386
-    Path: event:/Light switch
+    Path: event:/SFX/Player/Flashlight
   Event: 
   EventPlayTrigger: 0
   EventStopTrigger: 0
@@ -259,7 +259,7 @@ MonoBehaviour:
       Data2: 1261711604
       Data3: 500606848
       Data4: -1683929157
-    Path: event:/Player walk
+    Path: event:/SFX/Player/Player walk
   Event: 
   EventPlayTrigger: 0
   EventStopTrigger: 0

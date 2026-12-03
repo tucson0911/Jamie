@@ -603,7 +603,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3971963917699272753, guid: f3504a6dbbc9ed04685c5501d46639d2, type: 3}
       propertyPath: musicPlayer
-      value:
+      value: 
       objectReference: {fileID: 1400454848}
     - target: {fileID: 4363991983088138098, guid: f3504a6dbbc9ed04685c5501d46639d2, type: 3}
       propertyPath: m_AdditionalShaderChannelsFlag
@@ -864,7 +864,7 @@ MonoBehaviour:
       Data2: 1179313453
       Data3: 1687392425
       Data4: -1982128203
-    Path: event:/Theme
+    Path: event:/Music/Theme
   Event: 
   EventPlayTrigger: 1
   EventStopTrigger: 0
