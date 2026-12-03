@@ -17,6 +17,5 @@ MonoBehaviour:
   presentation: 0
   lines:
   - speaker: Alfie
-    text: So by the looks of it, Jamie should be in patient room number 502. If only
-      I could find a key.
+    text: It looks like Jamie is in room 502. If only I could find a key.
     holdSeconds: 8

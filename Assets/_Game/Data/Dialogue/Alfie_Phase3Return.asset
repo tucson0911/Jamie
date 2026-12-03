@@ -17,5 +17,6 @@ MonoBehaviour:
   presentation: 0
   lines:
   - speaker: Alfie
-    text: Well, that was not supposed to happen. This medicine should not be trusted.
+    text: Well, that was not supposed to happen. The medicine in here should not
+      be trusted.
     holdSeconds: 7.5

@@ -17,5 +17,5 @@ MonoBehaviour:
   presentation: 0
   lines:
   - speaker: Alfie
-    text: That was easy enough. I should go back to look for Jamie.
+    text: That was easy enough. I should go back now.
     holdSeconds: 6
