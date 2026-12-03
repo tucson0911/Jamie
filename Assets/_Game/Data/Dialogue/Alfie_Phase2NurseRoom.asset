@@ -17,5 +17,5 @@ MonoBehaviour:
   presentation: 0
   lines:
   - speaker: Alfie
-    text: After I died, this room unlocked. How does that make any sense?
+    text: It was locked before. How does that make any sense?
     holdSeconds: 7
