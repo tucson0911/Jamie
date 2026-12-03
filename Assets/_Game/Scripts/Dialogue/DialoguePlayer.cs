@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using TMPro;
@@ -35,6 +36,7 @@ namespace Jamie.Gameplay
 
         public bool IsPlaying => CurrentSequence != null;
         public DialogueSequence CurrentSequence { get; private set; }
+        public event Action<DialogueSequence> SequenceCompleted;
 
         private void Awake()
         {
@@ -55,11 +57,16 @@ namespace Jamie.Gameplay
 
         public void Play(DialogueSequence sequence)
         {
+            TryPlay(sequence);
+        }
+
+        public bool TryPlay(DialogueSequence sequence)
+        {
             if (!ready || !isActiveAndEnabled || sequence == null ||
                 sequence.Lines.Length == 0 ||
                 (sequence.PlayOncePerSession &&
                     (session.HasPlayedDialogue(sequence.Id) || pendingIds.Contains(sequence.Id))))
-                return;
+                return false;
 
             queue.Enqueue(sequence);
             if (sequence.PlayOncePerSession)
@@ -70,6 +77,8 @@ namespace Jamie.Gameplay
                 running = true;
                 StartCoroutine(PlayQueue());
             }
+
+            return true;
         }
 
         private IEnumerator PlayQueue()
@@ -94,11 +103,15 @@ namespace Jamie.Gameplay
                 skipIntroduction = false;
                 bool blackScreen = sequence.Presentation == DialoguePresentation.BlackScreen;
 
-                if (blackScreen)
+                if (blackScreen || sequence.PauseGameplay)
                 {
                     previousTimeScale = Time.timeScale;
                     ownsPause = true;
                     Time.timeScale = 0f;
+                }
+
+                if (blackScreen)
+                {
                     introductionGroup.alpha = 1f;
                     introductionGroup.blocksRaycasts = true;
                 }
@@ -129,14 +142,16 @@ namespace Jamie.Gameplay
                 {
                     yield return Fade(introductionGroup, 0f, revealWorldSeconds, false);
                     introductionGroup.blocksRaycasts = false;
-                    ReleasePause();
                 }
+
+                ReleasePause();
 
                 if (sequence.PlayOncePerSession)
                     session.MarkDialoguePlayed(sequence.Id);
 
                 pendingIds.Remove(sequence.Id);
                 CurrentSequence = null;
+                SequenceCompleted?.Invoke(sequence);
                 yield return null;
             }
 

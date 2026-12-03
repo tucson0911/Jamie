@@ -7,7 +7,13 @@ namespace Jamie.Gameplay
     public sealed class GeneratorInteractable : WorldInteractable
     {
         [SerializeField] private PhaseController phases;
-        [SerializeField] private MonsterPeekEncounter nurseDoorPeek;
+        [SerializeField] private HospitalPowerOutage hospitalPower;
+
+        [Header("Inspection")]
+        [SerializeField] private bool inspectionOnly;
+        [SerializeField] private DialoguePlayer dialoguePlayer;
+        [SerializeField] private DialogueSequence beforeOutageDialogue;
+        [SerializeField] private DialogueSequence duringOutageDialogue;
 
         [Header("Trigger Settings")]
         [Tooltip("The trigger zone GameObject to enable once the generator is started.")]
@@ -20,7 +26,11 @@ namespace Jamie.Gameplay
 
         public bool IsPowered { get; private set; }
 
-        public override string Prompt => "E - Pick up and put into generator";
+        public override string Prompt => inspectionOnly
+            ? "E - Inspect generator"
+            : hospitalPower != null && hospitalPower.IsOutage
+                ? "E - Put battery into generator"
+                : "E - Inspect battery";
 
         public override bool RequiresFlashlight => false;
 
@@ -31,10 +41,16 @@ namespace Jamie.Gameplay
             if (phases == null)
                 phases = FindFirstObjectByType<PhaseController>();
 
-            if (phases == null || nurseDoorPeek == null)
+            if (hospitalPower == null)
+                hospitalPower = FindFirstObjectByType<HospitalPowerOutage>();
+
+            if (dialoguePlayer == null)
+                dialoguePlayer = FindFirstObjectByType<DialoguePlayer>();
+
+            if (phases == null || hospitalPower == null)
             {
                 Debug.LogError(
-                    "Assign Phases and Nurse Door Peek " +
+                    "Assign Phases and Hospital Power " +
                     "on GeneratorInteractable.", this);
 
                 enabled = false;
@@ -51,14 +67,21 @@ namespace Jamie.Gameplay
                 Time.timeScale > 0f &&
                 !IsPowered &&
                 phases.CurrentPhase == HospitalPhase.First &&
-                nurseDoorPeek.HasPlayed &&
-                !nurseDoorPeek.IsPlaying;
+                (dialoguePlayer == null || !dialoguePlayer.IsPlaying);
         }
 
         public override void Interact(WorldInteractor interactor)
         {
             if (!CanInteract(interactor))
                 return;
+
+            if (inspectionOnly || !hospitalPower.IsOutage)
+            {
+                if (dialoguePlayer != null)
+                    dialoguePlayer.Play(hospitalPower.IsOutage
+                        ? duringOutageDialogue : beforeOutageDialogue);
+                return;
+            }
 
             IsPowered = true;
 

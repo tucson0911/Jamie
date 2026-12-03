@@ -14,6 +14,9 @@ namespace Jamie.Gameplay
         [SerializeField] private PhaseController phases;
         [SerializeField] private Transform peekPoint;
 
+        [SerializeField, Tooltip("Optional fixed-pose crawler used only for the glimpse. Leaves the hallway crawler and its AI in place.")]
+        private GameObject peekVisual;
+
         [SerializeField]
         private string encounterAreaName = "ScriptedEncounter";
 
@@ -45,6 +48,8 @@ namespace Jamie.Gameplay
             ai = GetComponent<CrawlerAI>();
             agent = GetComponent<NavMeshAgent>();
             presence = GetComponent<MonsterPhasePresence>();
+            if (peekVisual != null)
+                peekVisual.SetActive(false);
 
             if (phases == null)
                 phases = FindFirstObjectByType<PhaseController>();
@@ -113,6 +118,16 @@ namespace Jamie.Gameplay
                 Time.timeScale <= 0f ||
                 phases.CurrentPhase != HospitalPhase.First)
             {
+                return;
+            }
+
+            if (peekVisual != null)
+            {
+                peeking = true;
+                HasPlayed = true;
+                peekVisual.SetActive(true);
+                routine = StartCoroutine(Peek());
+                Debug.Log("[Encounter] Reception glimpse (passive crawler).", this);
                 return;
             }
 
@@ -220,6 +235,12 @@ namespace Jamie.Gameplay
                 return;
 
             peeking = false;
+
+            if (peekVisual != null)
+            {
+                peekVisual.SetActive(false);
+                return;
+            }
 
             // Hide before returning to the hallway.
             if (presence != null)

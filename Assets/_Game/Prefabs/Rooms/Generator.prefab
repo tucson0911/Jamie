@@ -1095,7 +1095,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -2318,8 +2318,8 @@ PrefabInstance:
     m_TransformParent: {fileID: 5917113126998085996}
     m_Modifications:
     - target: {fileID: 924157378760808397, guid: b73b2f1f888ed429299cf69fba1f9f01, type: 3}
-      propertyPath: m_Materials.Array.data[0]
-      value:
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     - target: {fileID: 7410441214701048191, guid: b73b2f1f888ed429299cf69fba1f9f01, type: 3}
       propertyPath: m_Enabled
@@ -2442,8 +2442,8 @@ PrefabInstance:
     m_TransformParent: {fileID: 5917113126998085996}
     m_Modifications:
     - target: {fileID: 924157378760808397, guid: b73b2f1f888ed429299cf69fba1f9f01, type: 3}
-      propertyPath: m_Materials.Array.data[0]
-      value:
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     - target: {fileID: 7410441214701048191, guid: b73b2f1f888ed429299cf69fba1f9f01, type: 3}
       propertyPath: m_Enabled
@@ -2606,8 +2606,8 @@ PrefabInstance:
       value: 90
       objectReference: {fileID: 0}
     - target: {fileID: 1055976244963780518, guid: ff2672549ee6202028a6455733e07634, type: 3}
-      propertyPath: m_Materials.Array.data[0]
-      value:
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     - target: {fileID: 2731218672072672228, guid: ff2672549ee6202028a6455733e07634, type: 3}
       propertyPath: m_ShadowMesh.m_LocalBounds.m_Center.x
@@ -2629,11 +2629,6 @@ PrefabInstance:
 --- !u!4 &4794610756164794657 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 857907068908888393, guid: ff2672549ee6202028a6455733e07634, type: 3}
-  m_PrefabInstance: {fileID: 5291172089932568680}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &8356729415012523600 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 4221867209917810232, guid: ff2672549ee6202028a6455733e07634, type: 3}
   m_PrefabInstance: {fileID: 5291172089932568680}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &5537550217874856659
@@ -2711,8 +2706,8 @@ PrefabInstance:
     m_TransformParent: {fileID: 5917113126998085996}
     m_Modifications:
     - target: {fileID: 924157378760808397, guid: b73b2f1f888ed429299cf69fba1f9f01, type: 3}
-      propertyPath: m_Materials.Array.data[0]
-      value:
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
       objectReference: {fileID: 2100000, guid: 1660d13d752ce40489a4c60f11750d83, type: 2}
     - target: {fileID: 7410441214701048191, guid: b73b2f1f888ed429299cf69fba1f9f01, type: 3}
       propertyPath: m_Enabled

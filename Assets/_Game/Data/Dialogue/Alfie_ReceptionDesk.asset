@@ -15,6 +15,7 @@ MonoBehaviour:
   dialogueId: story.reception-desk
   playOncePerSession: 1
   presentation: 0
+  pauseGameplay: 1
   lines:
   - speaker: Alfie
     text: It looks like Jamie is in room 502. If only I could find a key.
