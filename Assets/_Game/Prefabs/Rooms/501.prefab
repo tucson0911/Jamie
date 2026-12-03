@@ -718,12 +718,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NoteItem
   journalEntry: {fileID: 11400000, guid: 617ae412125379e261e725a1491bc209, type: 2}
-  noteTitle: MRI Machine
-  noteBody: 'There are some blood stains leading to here.
-
-
-    What could have happened
-    here? '
+  noteTitle: Note on MRI Machine
+  noteBody: 'Please clean before the next patient. '
   noteImage: {fileID: 0}
   noteImageWidth: 0
   noteImageHeight: 0
@@ -2472,7 +2468,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 937037830302067750, guid: a776699a3a4beb379882e934ea65712e, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1307264218713918311, guid: a776699a3a4beb379882e934ea65712e, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'

@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6c0ce2298f403d6408d5592d0c40c43c, type: 3}
   m_Name: Journal_Experimenation_TortureChair
   m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.JournalEntry
-  title: Pills lying on the floor
+  title: Torture Chair
   body: An old steel chair with cuffs on hands and legs.
   image: {fileID: 0}
   backgroundSprite: {fileID: -4865216036549045232, guid: f49b5ddf669953d43ad57df5847ba25a, type: 3}
