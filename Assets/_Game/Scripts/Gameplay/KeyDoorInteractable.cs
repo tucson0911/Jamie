@@ -1,3 +1,4 @@
+using FMODUnity;
 using UnityEngine;
 using UnityEngine.Events;
 
@@ -7,12 +8,17 @@ namespace Jamie.Gameplay
     [DisallowMultipleComponent]
     public sealed class KeyDoorInteractable : WorldInteractable
     {
+        private float lockedParam = 0f;
         [SerializeField] private string doorName = "reception door";
+        [SerializeField] private GameObject soundPlayer;
+        private StudioEventEmitter soundEmitter;
         [SerializeField] private bool needsKey = true;
         [SerializeField, Tooltip("Keep this door locked in every phase.")]
+        
         private bool permanentlyLocked;
 
-        [SerializeField] private ItemId requiredItem =
+        [SerializeField]
+        private ItemId requiredItem =
             ItemId.ReceptionKey;
 
         [SerializeField] private bool requireFlashlight;
@@ -35,7 +41,7 @@ namespace Jamie.Gameplay
         public override bool RequiresFlashlight =>
             requireFlashlight;
         public override bool HighlightWithoutFlashlight =>
-            !RequiresFlashlight;    
+            !RequiresFlashlight;
 
         public override string Prompt
         {
@@ -75,6 +81,7 @@ namespace Jamie.Gameplay
 
             if (temporarilyLocked)
             {
+                PlayDoorState(0f);
                 LockedFeedback();
                 onTemporaryLockedAttempt.Invoke();
                 return;
@@ -82,6 +89,7 @@ namespace Jamie.Gameplay
 
             if (permanentlyLocked)
             {
+                PlayDoorState(0f);
                 LockedFeedback();
                 Debug.Log($"[Door] The {doorName} is locked.", this);
                 return;
@@ -89,6 +97,7 @@ namespace Jamie.Gameplay
 
             if (phaseLock != null && !phaseLock.TryAccess())
             {
+                PlayDoorState(0f);
                 LockedFeedback();
                 return;
             }
@@ -100,6 +109,7 @@ namespace Jamie.Gameplay
 
                 if (inventory == null || !inventory.Has(requiredItem))
                 {
+                    PlayDoorState(0f);
                     LockedFeedback();
                     Debug.Log(
                         $"[Door] The {doorName} is locked. Find its key.",
@@ -111,6 +121,30 @@ namespace Jamie.Gameplay
             }
 
             door.SetOpen(!door.IsOpen);
+        }
+
+        private void Start()
+        {
+            if (soundPlayer != null)
+            {
+                soundEmitter = soundPlayer.GetComponent<StudioEventEmitter>();
+            }
+        }
+
+        private void PlayDoorState(float stateValue)
+        {
+            if (soundEmitter == null)
+                return;
+
+            Debug.Log($"Requested stateValue: {stateValue} | Inspector param: '{"DoorState"}'");
+            soundEmitter.Play();
+            soundEmitter.SetParameter("DoorState", stateValue);
+
+            if (soundEmitter.EventInstance.isValid())
+            {
+                soundEmitter.EventInstance.getParameterByName("DoorState", out float currentValue);
+                Debug.Log($"Door param '{"DoorState"}' is now: {currentValue}");
+            }
         }
 
         private static void LockedFeedback()

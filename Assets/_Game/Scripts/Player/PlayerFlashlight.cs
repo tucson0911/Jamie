@@ -74,7 +74,11 @@ namespace Jamie
             if (keyboard != null &&
                 keyboard.fKey.wasPressedThisFrame)
             {
-                soundEmitter.Play();
+                if (soundEmitter != null)
+                {
+                    soundEmitter.Play();
+                }
+               
                 SetOn(!IsOn);
             }
         }
