@@ -155,7 +155,7 @@ MonoBehaviour:
   maxAlpha: 0.9
   innerRadius: 0.35
   outerRadius: 0.85
-  logMetering: 1
+  logMetering: 0
 --- !u!4 &42082662
 Transform:
   m_ObjectHideFlags: 0
@@ -503,7 +503,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 159053732507787544, guid: f3504a6dbbc9ed04685c5501d46639d2, type: 3}
       propertyPath: m_fontSize
-      value: 56.7
+      value: 69
       objectReference: {fileID: 0}
     - target: {fileID: 159053732507787544, guid: f3504a6dbbc9ed04685c5501d46639d2, type: 3}
       propertyPath: m_fontColor32.rgba
@@ -515,7 +515,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 388087960259326099, guid: f3504a6dbbc9ed04685c5501d46639d2, type: 3}
       propertyPath: m_fontSize
-      value: 147.75
+      value: 200
       objectReference: {fileID: 0}
     - target: {fileID: 388087960259326099, guid: f3504a6dbbc9ed04685c5501d46639d2, type: 3}
       propertyPath: m_fontColor32.rgba
@@ -623,7 +623,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5218968385251936588, guid: f3504a6dbbc9ed04685c5501d46639d2, type: 3}
       propertyPath: m_fontSize
-      value: 73.5
+      value: 74
       objectReference: {fileID: 0}
     - target: {fileID: 5218968385251936588, guid: f3504a6dbbc9ed04685c5501d46639d2, type: 3}
       propertyPath: m_fontColor32.rgba
@@ -651,7 +651,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8319866116262000894, guid: f3504a6dbbc9ed04685c5501d46639d2, type: 3}
       propertyPath: m_fontSize
-      value: 73.5
+      value: 74
       objectReference: {fileID: 0}
     - target: {fileID: 8319866116262000894, guid: f3504a6dbbc9ed04685c5501d46639d2, type: 3}
       propertyPath: m_fontColor32.rgba
