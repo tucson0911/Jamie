@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: Journal_Photo
   m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.JournalEntry
   title: Polaroid Photograph
-  body: "Two friends in a photograph. They look like they\u2019re on a hiking trip.
-    \r\n\r\nOn the back of the photograph there\u2019s a note. \r\n\r\nAlfie and
-    Jamie 2023, Himalayas\r\n"
+  body: "Two familiar faces in a photograph. It's me and Jamie. Hiking partners.\n\r\nOn
+    the back of the photograph there\u2019s a note. \r\n\r\nAlfie and Jamie 2023,
+    Himalayas"
   image: {fileID: 21300000, guid: 449dc265738a4024d9a8cbd10c6f1aee, type: 3}
   backgroundSprite: {fileID: 21300000, guid: bd478b74d33bc504d82b697182338543, type: 3}
   category: 0
