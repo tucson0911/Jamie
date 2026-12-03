@@ -6,6 +6,7 @@ using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
+using FMODUnity;
 
 namespace Jamie
 {
@@ -26,6 +27,7 @@ namespace Jamie
         [SerializeField] private GameObject settingsPanel;
         [SerializeField] private Slider volumeSlider;
         [SerializeField] private TMP_Text volumeLabel;
+        [SerializeField] private StudioEventEmitter musicPlayer;
 
         private MasterVolumeSettings volumeSettings;
         private bool starting;
@@ -121,6 +123,12 @@ namespace Jamie
             fadeOverlay.alpha = 1f;
             GameSession.ResetForNewGame();
             Time.timeScale = 1f;
+            
+            if (musicPlayer != null && musicPlayer.IsPlaying())
+            {
+                musicPlayer.EventInstance.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT);
+                musicPlayer.Stop();
+            }
             yield return SceneManager.LoadSceneAsync(firstPhaseScene, LoadSceneMode.Single);
         }
 

@@ -515,7 +515,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 388087960259326099, guid: f3504a6dbbc9ed04685c5501d46639d2, type: 3}
       propertyPath: m_fontSize
-      value: 200
+      value: 199.7
       objectReference: {fileID: 0}
     - target: {fileID: 388087960259326099, guid: f3504a6dbbc9ed04685c5501d46639d2, type: 3}
       propertyPath: m_fontColor32.rgba
@@ -613,6 +613,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3971963917699272753, guid: f3504a6dbbc9ed04685c5501d46639d2, type: 3}
+      propertyPath: musicPlayer
+      value: 
+      objectReference: {fileID: 1400454848}
     - target: {fileID: 4363991983088138098, guid: f3504a6dbbc9ed04685c5501d46639d2, type: 3}
       propertyPath: m_AdditionalShaderChannelsFlag
       value: 25
@@ -764,7 +768,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0, g: 0, b: 0, a: 0}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -847,7 +851,7 @@ GameObject:
   - component: {fileID: 1400454849}
   - component: {fileID: 1400454848}
   m_Layer: 0
-  m_Name: AudioEmitter
+  m_Name: MusicPlayer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
