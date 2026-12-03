@@ -12,8 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6c0ce2298f403d6408d5592d0c40c43c, type: 3}
   m_Name: Journal_503_Tray
   m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.JournalEntry
-  title: "Tray"
-  body: "Files from some other patient.\r\n\r\nSays they suffered from lung cancer. \r\n\r\nThey injected them as part of immunotherapy.\r\n\r\nIf this is part of a normal procedure, why so much blood?"
+  title: Patient Files
+  body: "Patient #325 currently in room 503 suffering from lung cancer. \n\nTreatment
+    plan - immunotherapy 2 times a day.\r\n"
   image: {fileID: 0}
+  backgroundSprite: {fileID: 3437150602573924616, guid: 10f126d0ca18eaa4ca47bc9695561ddd, type: 3}
   category: 0
   sortOrder: 30

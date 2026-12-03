@@ -13,10 +13,9 @@ MonoBehaviour:
   m_Name: Journal_Portrait
   m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.JournalEntry
   title: Family Portrait
-  body: 'I remember the person in this photograph. That''s my dad in his doctor''s
-    suit. Taking this photograph was one of the rare moments he would spend with
-    me. '
-  image: {fileID: 0}
-  backgroundSprite: {fileID: 0}
+  body: 'I was three years old when we took this photograph. That''s my dad in his doctor''s suit. These were the rare moments
+    he would spend with me. '
+  image: {fileID: 21300000, guid: d3dd2c81e989cfe49a4f209d2264f49f, type: 3}
+  backgroundSprite: {fileID: 21300000, guid: bd478b74d33bc504d82b697182338543, type: 3}
   category: 0
   sortOrder: 20

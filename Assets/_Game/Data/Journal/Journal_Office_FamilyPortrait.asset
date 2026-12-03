@@ -13,7 +13,15 @@ MonoBehaviour:
   m_Name: Journal_Office_FamilyPortrait
   m_EditorClassIdentifier: Assembly-CSharp::Jamie.Gameplay.JournalEntry
   title: Pills lying on the floor
-  body: "I remember getting this photograph taken.\n\nI was only 3 years old.\n\nThat's my dad in his doctor's suit. \n\nTaking this photograph was one of the rare moments he would spend with me. "
-  image: {fileID: 0}
+  body: 'I remember getting this photograph taken.
+
+
+    I was only 3 years old.
+
+
+    Taking
+    this photograph was one of the rare moments he would spend with me. '
+  image: {fileID: -1327197864541728564, guid: 3c903816418ab0347b58babb9d8e4337, type: 3}
+  backgroundSprite: {fileID: 21300000, guid: bd478b74d33bc504d82b697182338543, type: 3}
   category: 0
   sortOrder: 30

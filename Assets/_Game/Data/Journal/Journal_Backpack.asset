@@ -15,6 +15,7 @@ MonoBehaviour:
   title: Hiking Rucksack
   body: "There\u2019s a muddy rucksack. \n\nIt looks like it is full of hiking supplies.
     \n\nJamie has a similar bag like this."
-  image: {fileID: 0}
+  image: {fileID: 21300000, guid: 8fe3ce22eed9d9c46af3bc1ae84f563f, type: 3}
+  backgroundSprite: {fileID: 21300000, guid: 7c2265659055141409c1cc09a5542848, type: 3}
   category: 0
   sortOrder: 20

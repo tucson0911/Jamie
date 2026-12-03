@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: d81f11a920ffbb13bb299ff0cbec18c8
+guid: e29ef74e7173444458bc9e589909d6b6
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 2679450770238305592
-    second: torn_paper_0
+      213: 2220801274368007210
+    second: PlaneTickets2_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -46,7 +46,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: torn_paper_0
+      name: PlaneTickets2_0
       rect:
         serializedVersion: 2
-        x: 116
-        y: 26
-        width: 472
-        height: 634
+        x: 0
+        y: 0
+        width: 640
+        height: 472
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 835733977425f2520800000000000000
-      internalID: 2679450770238305592
+      spriteID: a2c90732efed1de10800000000000000
+      internalID: 2220801274368007210
       vertices: []
       indices: 
       edges: []
@@ -125,7 +125,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      torn_paper_0: 2679450770238305592
+      PlaneTickets2_0: 2220801274368007210
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
