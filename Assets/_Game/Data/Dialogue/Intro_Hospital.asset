@@ -17,6 +17,13 @@ MonoBehaviour:
   presentation: 1
   lines:
   - speaker: 
+    text: Please be aware that this game contains medical themes, hospital imagery,
+      and references to cancer treatment.
+    holdSeconds: 7.5
+  - speaker: 
+    text: Please take care when playing the game.
+    holdSeconds: 4
+  - speaker: 
     text: 'You find yourself in a hospital.
 
       You wake up in a cold sweat in
