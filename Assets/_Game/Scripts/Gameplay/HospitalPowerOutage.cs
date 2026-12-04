@@ -23,6 +23,8 @@ namespace Jamie.Gameplay
         private Vector2 emergencyOnSeconds = new Vector2(0.1f, 0.25f);
         [SerializeField] private GameObject alarmPlayer;
         private StudioEventEmitter alarmEmitter;
+        [SerializeField] private GameObject powerOutagePlayer;
+        private StudioEventEmitter powerOutageEmitter;
 
         [SerializeField]
         private Vector2 emergencyOffSeconds = new Vector2(0.2f, 0.6f);
@@ -72,6 +74,11 @@ namespace Jamie.Gameplay
             {
                 alarmEmitter = alarmPlayer.GetComponent<StudioEventEmitter>();
             }
+
+            if (powerOutagePlayer != null)
+            {
+                powerOutageEmitter = powerOutagePlayer.GetComponent<StudioEventEmitter>();
+            }
         }
 
         private void OnEnable()
@@ -114,7 +121,17 @@ namespace Jamie.Gameplay
 
         private IEnumerator FailPower()
         {
-            alarmEmitter.Play();
+            if (alarmEmitter != null)
+            {
+                alarmEmitter.Play();
+
+            }
+
+            if (powerOutageEmitter != null)
+            {
+                powerOutageEmitter.Play();
+
+            }
             bool wasOn = flashlight.IsOn;
             flashlight.SetInputBlocked(true);
             float elapsed = 0f;

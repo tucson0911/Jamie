@@ -1,6 +1,7 @@
 using UnityEngine;
 using System.Collections;
 using UnityEngine.Events;
+using FMODUnity;
 
 public class RemoveHallway : MonoBehaviour
 {
@@ -10,9 +11,22 @@ public class RemoveHallway : MonoBehaviour
     [SerializeField] private float move_y = 160;
     [SerializeField] private Transform jamie_crawler;
     [SerializeField] private UnityEvent onMapShifted = new UnityEvent();
+    [SerializeField] private GameObject musicPlayer;
+    private StudioEventEmitter musicEmitter;
+
     private bool hasTriggered = false;
 
-    private void OnTriggerEnter2D(Collider2D other) {
+
+    private void Start()
+    {
+        if (musicPlayer != null)
+        {
+            musicEmitter = musicPlayer.GetComponent<StudioEventEmitter>();
+        }
+    }
+
+    private void OnTriggerEnter2D(Collider2D other)
+    {
         Debug.Log("Triggered");
         if (hasTriggered || (!string.IsNullOrEmpty(triggerTag) && !other.CompareTag(triggerTag)))
         {
@@ -21,25 +35,38 @@ public class RemoveHallway : MonoBehaviour
 
         ExecuteRemoveHallway();
         EnableJamie();
+        PlayMusic();
     }
 
-    private void EnableJamie() {
-        if (jamie_crawler != null) {
+    private void PlayMusic()
+    {
+        if (musicEmitter != null)
+        {
+            musicEmitter.Play();
+        }
+    }
+    private void EnableJamie()
+    {
+        if (jamie_crawler != null)
+        {
             jamie_crawler.gameObject.SetActive(true);
         }
     }
 
-    public void ExecuteRemoveHallway() {
+    public void ExecuteRemoveHallway()
+    {
         if (hasTriggered)
             return;
 
         hasTriggered = true;
         Debug.Log("Removeing hallway");
-        if (hallway != null) {
+        if (hallway != null)
+        {
             Destroy(hallway.gameObject);
         }
         Debug.Log("Moving map transform");
-        if (part_1 != null) {
+        if (part_1 != null)
+        {
             part_1.position = new Vector2(0, move_y);
         }
 

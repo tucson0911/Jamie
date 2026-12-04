@@ -1,4 +1,5 @@
 using System.Collections;
+using FMODUnity;
 using Jamie.Gameplay;
 using UnityEngine;
 using UnityEngine.Events;
@@ -9,6 +10,7 @@ namespace Jamie
     public sealed class DeathLoopController : MonoBehaviour
     {
         [Header("Scene References")]
+        [SerializeField] private GameObject soundsParent;
         [SerializeField] private PlayerController player;
         [SerializeField] private CameraFollow cameraFollow;
         [SerializeField] private Transform bedSpawn;
@@ -42,6 +44,24 @@ namespace Jamie
         public int DeathCount { get; private set; }
         public bool IsTransitioning { get; private set; }
 
+
+        public void StopAllSounds()
+        {
+            if (player.walkingSoundEmitter != null)
+            {
+                player.walkingSoundEmitter.Stop();
+            }
+            
+            if (soundsParent == null) return;
+
+            // Pass 'true' to include inactive GameObjects/emitters
+            StudioEventEmitter[] emitters = soundsParent.GetComponentsInChildren<StudioEventEmitter>(true);
+
+            foreach (StudioEventEmitter emitter in emitters)
+            {
+                emitter.Stop();
+            }
+        }
 
         private void Awake()
         {
@@ -123,7 +143,7 @@ namespace Jamie
 
         private IEnumerator DeathSequence(string sceneToLoad)
         {
-            player.walkingSoundEmitter.Stop();
+            StopAllSounds();
             yield return FadeTo(1f, fadeOutSeconds);
             onBlackReached.Invoke();
 

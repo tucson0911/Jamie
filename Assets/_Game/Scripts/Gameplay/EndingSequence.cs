@@ -40,6 +40,9 @@ namespace Jamie.Gameplay
         [SerializeField] private EndingCredit[] credits = Array.Empty<EndingCredit>();
         [SerializeField] private string menuScene = "TitleScreen";
 
+        [SerializeField] private GameObject creditsMusicPlayer;
+        private StudioEventEmitter creditsMusicEmitter;
+
         [Header("Timing (seconds)")]
         [SerializeField, Min(0.1f)] private float cameraMoveSeconds = 3.2f;
         [SerializeField, Min(0.1f)] private float zoomSize = 1.6f;
@@ -81,6 +84,30 @@ namespace Jamie.Gameplay
 
         public bool IsPlaying { get; private set; }
         public string Stage { get; private set; } = "Idle";
+
+        private void Start()
+        {
+            if (creditsMusicPlayer != null)
+            {
+                creditsMusicEmitter = creditsMusicPlayer.GetComponent<StudioEventEmitter>();
+            }
+        }
+
+        private void PlayCreditsMusic()
+        {
+            if (creditsMusicEmitter != null)
+            {
+                creditsMusicEmitter.Play();
+            }
+        }
+
+        private void StopCreditsMusic()
+        {
+            if (creditsMusicEmitter != null && creditsMusicEmitter.IsPlaying())
+            {
+                creditsMusicEmitter.Stop();
+            }
+        }
 
         private void Awake()
         {
@@ -161,11 +188,22 @@ namespace Jamie.Gameplay
                     (sceneAudioToFade.Length > 0 || emitter.gameObject.scene == gameObject.scene) &&
                     emitter.EventInstance.getVolume(out float volume) == FMOD.RESULT.OK)
                     sounds.Add((emitter.EventInstance, volume));
+
             yield return Animate(audioFadeSeconds, t =>
             {
                 foreach (var sound in sounds)
-                    if (sound.sound.isValid()) sound.sound.setVolume(sound.volume * (1f - t));
+                    if (sound.sound.isValid())
+                        sound.sound.setVolume(sound.volume * (1f - t));
             });
+
+            foreach (var sound in sounds)
+            {
+                if (sound.sound.isValid())
+                {
+                    sound.sound.stop(FMOD.Studio.STOP_MODE.IMMEDIATE);
+                    sound.sound.setVolume(sound.volume); // Optional: restore original volume if reused later
+                }
+            }
 
             Stage = "Final screech";
             onFinalScreech.Invoke();
@@ -176,6 +214,8 @@ namespace Jamie.Gameplay
             }
             yield return new WaitForSecondsRealtime(screechHoldSeconds);
 
+
+            PlayCreditsMusic();
             Stage = "Title";
             yield return ShowMessage("Jamie", new Color32(143, 174, 121, 255), titleHoldSeconds, titleFont, 180f);
             Stage = "Credits";
@@ -204,6 +244,7 @@ namespace Jamie.Gameplay
                 Debug.LogError($"Add '{menuScene}' to the enabled Build Profiles scene list.", this);
                 yield break;
             }
+            StopCreditsMusic();
             yield return SceneManager.LoadSceneAsync(menuScene, LoadSceneMode.Single);
         }
 

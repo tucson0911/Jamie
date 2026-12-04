@@ -36,7 +36,10 @@ namespace Jamie.Gameplay
 
         private void Start()
         {
-            soundEmitter = soundPlayer.GetComponent<StudioEventEmitter>();
+            if (soundPlayer != null)
+            {
+                soundEmitter = soundPlayer.GetComponent<StudioEventEmitter>();
+            }
         }
 
         private void PlayDoorState(float stateValue)
