@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.Events;
+using FMODUnity;
 
 namespace Jamie.Gameplay
 {
@@ -12,11 +13,21 @@ namespace Jamie.Gameplay
 
         [Header("Events")]
         [SerializeField] private UnityEvent onClosed = new UnityEvent();
+        [SerializeField] private GameObject soundPlayer;
+        private StudioEventEmitter soundEmitter;
 
         private float previousTimeScale = 1f;
 
         public bool IsOpen { get; private set; }
 
+
+        private void Start()
+        {
+            if (soundPlayer != null)
+            {
+                soundEmitter = soundPlayer.GetComponent<StudioEventEmitter>();
+            }
+        }
         private void Awake()
         {
             if (journalPanel == null)
@@ -42,9 +53,29 @@ namespace Jamie.Gameplay
             }
 
             if (IsOpen)
+            {
                 CloseJournal();
+            }
             else
+            {
                 OpenJournal();
+            }
+        }
+
+        private void PlayJournalState(float stateValue)
+        {
+            if (soundEmitter == null)
+                return;
+
+            Debug.Log($"Requested stateValue: {stateValue} | Inspector param: '{"JournalState"}'");
+            soundEmitter.Play();
+            soundEmitter.SetParameter("JournalState", stateValue);
+
+            if (soundEmitter.EventInstance.isValid())
+            {
+                soundEmitter.EventInstance.getParameterByName("JournalState", out float currentValue);
+                Debug.Log($"Door param '{"JournalState"}' is now: {currentValue}");
+            }
         }
 
         public void OpenJournal()
@@ -60,6 +91,8 @@ namespace Jamie.Gameplay
                 return;
             }
 
+            PlayJournalState(0f);         
+
             previousTimeScale = Time.timeScale;
             IsOpen = true;
 
@@ -72,6 +105,7 @@ namespace Jamie.Gameplay
             if (!IsOpen)
                 return;
 
+            PlayJournalState(1f);           
             IsOpen = false;
             SetVisible(false);
 

@@ -426,6 +426,9 @@ MonoBehaviour:
   - SFX
   - SFX.assets
   - SFX.streams
+  - UI
+  - UI.assets
+  - UI.streams
   BanksToLoad: []
   LiveUpdatePort: 9264
   EnableMemoryTracking: 0
